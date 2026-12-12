@@ -1,14 +1,14 @@
 {
  "version": 2,
- "stand": "2026-12-12T03:16:56.947Z",
+ "stand": "2026-12-12T20:58:29.252Z",
  "lauf_datum": "2026-12-12",
- "lauf_uhr": "04:16",
- "lauf": 14,
+ "lauf_uhr": "21:58",
+ "lauf": 15,
  "kurs_datum": "2026-12-11",
  "platz": {
-  "gold": "3.753",
-  "brent": "82,74",
-  "btc": "47.379",
+  "gold": "3.744",
+  "brent": "84,77",
+  "btc": "47.813",
   "btc_unter_hoch": "45",
   "estr_netto": "2,3",
   "inflation": "3,7",
@@ -26,7 +26,7 @@
    "gruppe": "aktien",
    "einheit": "€",
    "nk": 2,
-   "wert": 159.36,
+   "wert": 159.36000061035156,
    "delta": -0.21,
    "pp": false,
    "monat": -3.73,
@@ -482,11 +482,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 3753.39990234375,
-   "delta": 0.2,
+   "wert": 3743.699951171875,
+   "delta": -0.06,
    "pp": false,
-   "monat": -6.18,
-   "unterHoch": 29.43,
+   "monat": -6.42,
+   "unterHoch": 29.61,
    "datum": "2026-12-11",
    "verlauf": [
     4424.9,
@@ -548,7 +548,7 @@
     3797.1,
     3801.8,
     3745.8,
-    3753.4
+    3743.7
    ]
   },
   {
@@ -558,11 +558,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 2,
-   "wert": 82.73999786376953,
-   "delta": -8.25,
+   "wert": 84.7699966430664,
+   "delta": -6,
    "pp": false,
-   "monat": -10.8,
-   "unterHoch": 30.09,
+   "monat": -8.61,
+   "unterHoch": 28.37,
    "datum": "2026-12-11",
    "verlauf": [
     103.87,
@@ -624,7 +624,7 @@
     90.75,
     89.7,
     90.18,
-    82.74
+    84.77
    ]
   },
   {
@@ -634,14 +634,13 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 47378.6796875,
-   "delta": 1.07,
+   "wert": 47812.921875,
+   "delta": 1.88,
    "pp": false,
-   "monat": -19.42,
-   "unterHoch": 45.29,
+   "monat": -20.44,
+   "unterHoch": 44.79,
    "datum": "2026-12-12",
    "verlauf": [
-    83095.1,
     81562.5,
     82141.5,
     81500.8,
@@ -700,7 +699,8 @@
     47297.5,
     50420.1,
     46876.6,
-    47378.7
+    46930.4,
+    47812.9
    ]
   },
   {
@@ -786,7 +786,7 @@
    "gruppe": "zinsen",
    "einheit": "%",
    "nk": 2,
-   "wert": 4.883000373840332,
+   "wert": 4.882999897003174,
    "delta": -0.05,
    "pp": true,
    "monat": null,
@@ -865,11 +865,10 @@
    "wert": 23.25,
    "delta": -11.36,
    "pp": false,
-   "monat": 32.93,
+   "monat": 24.33,
    "unterHoch": 35.22,
    "datum": "2026-12-11",
    "verlauf": [
-    14.81,
     14.87,
     14.21,
     15.18,
@@ -918,6 +917,7 @@
     26.62,
     26.36,
     28.29,
+    26.8,
     23.81,
     21.96,
     19.26,
@@ -1050,13 +1050,13 @@
  ],
  "lage": {
   "titel": "Welt-Aktien treten auf der Stelle (−0,2 %) — Ampel gelb",
-  "text": "Der weltweite Aktienmarkt schloss am 11.12.2026 −0,21 % und liegt 5,0 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −3,7 %. DAX −1,1 %, S&P 500 +0,3 %. Brent-Öl kostet 82,74 $, Gold 3.753 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "text": "Der weltweite Aktienmarkt schloss am 11.12.2026 −0,21 % und liegt 5,0 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −3,7 %. DAX −1,1 %, S&P 500 +0,3 %. Brent-Öl kostet 84,77 $, Gold 3.744 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "auto_titel": "Welt-Aktien treten auf der Stelle (−0,2 %) — Ampel gelb",
-  "auto_text": "Der weltweite Aktienmarkt schloss am 11.12.2026 −0,21 % und liegt 5,0 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −3,7 %. DAX −1,1 %, S&P 500 +0,3 %. Brent-Öl kostet 82,74 $, Gold 3.753 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "auto_text": "Der weltweite Aktienmarkt schloss am 11.12.2026 −0,21 % und liegt 5,0 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −3,7 %. DAX −1,1 %, S&P 500 +0,3 %. Brent-Öl kostet 84,77 $, Gold 3.744 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "vonKI": false
  },
  "barometer": {
-  "wert": 41,
+  "wert": 42,
   "text": "Normal. Die üblichen Sorgen, nichts Außergewöhnliches.",
   "teile": [
    {
@@ -1076,8 +1076,8 @@
    },
    {
     "name": "Ölpreis",
-    "wert": 32,
-    "ist": "Brent 82,74 $"
+    "wert": 37,
+    "ist": "Brent 84,77 $"
    },
    {
     "name": "Inflation",
@@ -1127,7 +1127,7 @@
     "name": "Energiepreis",
     "gewicht": 2,
     "regel": "Brent über 95 $ → rot · 80 bis 95 $ → gelb · darunter grün",
-    "ist": "Brent 82,74 $",
+    "ist": "Brent 84,77 $",
     "ampel": "gelb",
     "text": "Erhöht, aber kein Schock. Die Energiepreise bleiben der Punkt, an dem die Lage am schnellsten kippen kann."
    },
@@ -1237,7 +1237,7 @@
   },
   {
    "stufe": "info",
-   "titel": "Gold 29 % unter seinem Hoch",
+   "titel": "Gold 30 % unter seinem Hoch",
    "text": "Gold schwankt stärker, als sein Ruf vermuten lässt, und zahlt keine Zinsen. Es bleibt eine Versicherung, kein Renditebringer — die Zielquote ändert sich durch den Rückgang nicht.",
    "regel": "Gold mehr als 12 % unter 52-Wochen-Hoch",
    "betrifft": "Gold"
@@ -1259,6 +1259,46 @@
  ],
  "news": [
   {
+   "titel": "Wirkung der Stromsteuersenkung könnte verpuffen",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
+   "zeit": "2026-12-12T15:02:19.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+   "zeit": "2026-12-12T11:01:59.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Retouren werden zu \"Mystery Boxes\"",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
+   "zeit": "2026-12-12T07:06:26.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Was der digitale Euro bringen soll",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "zeit": "2026-12-12T06:48:12.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+   "zeit": "2026-12-12T04:00:25.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
    "titel": "Wirtschaft vor acht vom 11.12.1026",
    "link": "https://www.tagesschau.de/video/video-1699784.html",
    "zeit": "2026-12-11T18:58:46.000Z",
@@ -1275,49 +1315,9 @@
    "warum": ""
   },
   {
-   "titel": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-   "zeit": "2026-12-11T16:40:45.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
    "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
    "zeit": "2026-12-11T15:15:00.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
-   "zeit": "2026-12-11T12:12:34.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
-   "zeit": "2026-12-11T11:32:04.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Bundestag beschließt schwarz-rote Pflegereform",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-   "zeit": "2026-12-11T11:27:09.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Update Wirtschaft vom 11.12.2026",
-   "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1699450.html",
-   "zeit": "2026-12-11T10:29:16.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
@@ -2990,7 +2990,7 @@
     117.11,
     117.11,
     117.13,
-    117.23
+    117.24
    ]
   },
   "IBCA.DE": {
@@ -3354,16 +3354,15 @@
    ]
   },
   "BTC-EUR": {
-   "k": 44000,
+   "k": 44379.09,
    "w": "EUR",
-   "e": 44000,
-   "d": 1.01,
-   "m": -17.89,
-   "j": -42.76,
-   "a": 42.73,
+   "e": 44379.09,
+   "d": 2.01,
+   "m": -19,
+   "j": -42.27,
+   "a": 42.24,
    "dt": "2026-12-12",
    "v": [
-    74184,
     72858,
     73258,
     72517,
@@ -3422,20 +3421,20 @@
     43531,
     46299,
     43559,
-    44000
+    43504,
+    44379
    ]
   },
   "ETH-EUR": {
-   "k": 1350.34,
+   "k": 1358.14,
    "w": "EUR",
-   "e": 1350.34,
-   "d": 0.35,
-   "m": -8.51,
-   "j": -48.58,
-   "a": 44.26,
+   "e": 1358.14,
+   "d": 1.14,
+   "m": -11.45,
+   "j": -48.29,
+   "a": 43.93,
    "dt": "2026-12-12",
    "v": [
-    2228.9,
     2160.1,
     2176.6,
     2153,
@@ -3494,7 +3493,8 @@
     1315.1,
     1386.2,
     1345.6,
-    1350.3
+    1342.8,
+    1358.1
    ]
   },
   "AAPL": {
@@ -7460,7 +7460,7 @@
   "NOVO-B.CO": {
    "k": 286.55,
    "w": "DKK",
-   "e": 38.33394,
+   "e": 38.33393,
    "d": 0.12,
    "m": 3.92,
    "j": -10.37,
@@ -7999,8 +7999,8 @@
     "nr": 1,
     "bedingung": "Brent-Öl schließt über 95 $",
     "aktion": "20 % der Welt-Aktien verkaufen, Erlös je zur Hälfte in Gold und kurzlaufende Anleihen",
-    "ist": "Brent 82,74 $",
-    "naehe": 87,
+    "ist": "Brent 84,77 $",
+    "naehe": 89,
     "status": "nah dran"
    },
    {
