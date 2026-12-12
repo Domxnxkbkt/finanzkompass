@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FinanzKompass</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="kopf"><div class="kopf-in">
+  <div class="marke"><b>🧭 FinanzKompass</b><small id="stand"></small></div>
+  <nav id="tabs" role="tablist"></nav>
+</div></header>
+<main>
+  <div id="alt"></div>
+  <section class="ansicht" id="v-heute"></section>
+  <section class="ansicht" id="v-markt"></section>
+  <section class="ansicht" id="v-plan"></section>
+  <section class="ansicht" id="v-bot"></section>
+  <section class="ansicht" id="v-depot"></section>
+  <section class="ansicht" id="v-lernen"></section>
+  <footer id="fuss"></footer>
+</main>
+<dialog id="blatt"><div class="blatt" id="blatt-in"></div></dialog>
+
+<script src="inhalt.js"></script>
+<script src="daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

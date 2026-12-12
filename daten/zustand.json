@@ -1,0 +1,1037 @@
+{
+ "lauf": 13,
+ "merker": {
+  "dfr": 2.5,
+  "estr": 2.443,
+  "infl": [
+   "2026-11",
+   3.7
+  ],
+  "kern": [
+   [
+    "2026-08",
+    2.4
+   ],
+   [
+    "2026-09",
+    2.5
+   ],
+   [
+    "2026-10",
+    2.6
+   ],
+   [
+    "2026-11",
+    2.4
+   ]
+  ],
+  "cape": [
+   "2026-11-20",
+   37.86
+  ],
+  "dip": 0,
+  "oel": false
+ },
+ "buch": [
+  {
+   "id": "plan-2026-11",
+   "datum": "2026-11-16",
+   "typ": "kaufen",
+   "sym": "VGWL.DE",
+   "name": "Vanguard FTSE All-World UCITS ETF (ausschüttend)",
+   "kurs": 163.36,
+   "titel": "Monatsrate investieren",
+   "herkunft": "regel",
+   "bot": "Bot hält seine Aufteilung"
+  },
+  {
+   "id": "oel-2026-11-27",
+   "datum": "2026-11-27",
+   "typ": "verkaufen",
+   "sym": "VGWL.DE",
+   "name": "Vanguard FTSE All-World UCITS ETF (ausschüttend)",
+   "kurs": 159.96,
+   "titel": "Ölpreisschock: Brent 95,44 $",
+   "herkunft": "regel",
+   "bot": "Bot-Regel 1"
+  },
+  {
+   "id": "plan-2026-12",
+   "datum": "2026-12-08",
+   "typ": "kaufen",
+   "sym": "VGWL.DE",
+   "name": "Vanguard FTSE All-World UCITS ETF (ausschüttend)",
+   "kurs": 160.5,
+   "titel": "Monatsrate investieren",
+   "herkunft": "regel",
+   "bot": "Bot hält seine Aufteilung"
+  }
+ ],
+ "bot": {
+  "name": "SOFUS",
+  "start_kapital": 10000,
+  "start_datum": "2026-08-04",
+  "cash": 311.6021187440605,
+  "positionen": [
+   {
+    "id": "welt",
+    "name": "Vanguard FTSE All-World",
+    "kurzname": "Welt-Aktien",
+    "isin": "IE00B3RBWM25",
+    "sym": "VGWL.DE",
+    "klasse": "Aktien welt",
+    "ter": 0.22,
+    "ziel": 30,
+    "ausschuettend": true,
+    "these": "Kern des Depots. Weltweite Beteiligung, nichts zu entscheiden.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 162.28,
+      "stueck": 14.789253142716294
+     },
+     {
+      "d": "2026-12-08",
+      "stueck": 3.722957303975574,
+      "preis": 160.5
+     }
+    ],
+    "div_bis": "2026-09-17"
+   },
+   {
+    "id": "geld",
+    "name": "Xtrackers II EUR Overnight Rate Swap",
+    "kurzname": "Geldmarkt",
+    "isin": "LU0290358497",
+    "sym": "XEON.DE",
+    "klasse": "Geldmarkt",
+    "ter": 0.1,
+    "ziel": 18,
+    "ausschuettend": false,
+    "these": "Reserve für Rücksetzer. Bringt den Tagesgeldzins und schwankt praktisch nicht.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 149.823,
+      "stueck": 8.031268497086911
+     }
+    ],
+    "div_bis": "2026-08-04"
+   },
+   {
+    "id": "kurz",
+    "name": "iShares € Govt Bond 1–3yr",
+    "kurzname": "Kurzläufer-Anleihen",
+    "isin": "IE00B3VTMJ91",
+    "sym": "CBE3.L",
+    "klasse": "Anleihen",
+    "ter": 0.15,
+    "ziel": 15,
+    "ausschuettend": false,
+    "these": "Stoßdämpfer mit kurzer Laufzeit — reagiert kaum auf Zinsänderungen.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 116.445,
+      "stueck": 12.88161793121216
+     },
+     {
+      "d": "2026-11-27",
+      "stueck": 2.50490882368264,
+      "preis": 116.855
+     }
+    ],
+    "div_bis": "2026-08-04"
+   },
+   {
+    "id": "europa",
+    "name": "iShares STOXX Europe 600",
+    "kurzname": "Europa-Aktien",
+    "isin": "DE0002635307",
+    "sym": "EXSA.DE",
+    "klasse": "Aktien Region",
+    "ter": 0.2,
+    "ziel": 12,
+    "ausschuettend": true,
+    "these": "Bewusstes Europa-Übergewicht: günstigere Bewertung, Banken profitieren von hohen Zinsen.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 65.57,
+      "stueck": 18.301052310507856
+     }
+    ],
+    "div_bis": "2026-09-15"
+   },
+   {
+    "id": "gold",
+    "name": "iShares Physical Gold ETC",
+    "kurzname": "Gold",
+    "isin": "IE00B4ND3602",
+    "sym": "PPFB.DE",
+    "klasse": "Gold",
+    "ter": 0.12,
+    "ziel": 10,
+    "ausschuettend": false,
+    "these": "Versicherung gegen die Rückkehr des Energieschocks. Bewusst nur 10 %, weil Gold teuer ist.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 68.695,
+      "stueck": 14.557100225635056
+     },
+     {
+      "d": "2026-11-27",
+      "stueck": 4.549442736412875,
+      "preis": 64.34
+     }
+    ],
+    "div_bis": "2026-08-04"
+   },
+   {
+    "id": "thema",
+    "name": "VanEck Defense UCITS ETF",
+    "kurzname": "Rüstungs-ETF",
+    "isin": "IE000YYE6WK5",
+    "sym": "DFEN.DE",
+    "klasse": "Aktien Thema",
+    "ter": 0.55,
+    "ziel": 7,
+    "ausschuettend": false,
+    "these": "Mehrjähriger staatlich finanzierter Investitionszyklus. Klein gehalten, weil viel eingepreist ist.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 55.68,
+      "stueck": 12.571839080459771
+     }
+    ],
+    "div_bis": "2026-08-04"
+   },
+   {
+    "id": "em",
+    "name": "iShares Core MSCI EM IMI",
+    "kurzname": "Schwellenländer",
+    "isin": "IE00BKM4GZ66",
+    "sym": "IS3N.DE",
+    "klasse": "Aktien Region",
+    "ter": 0.18,
+    "ziel": 5,
+    "ausschuettend": false,
+    "these": "Kleines Übergewicht Schwellenländer wegen der Bewertungslücke zu den USA.",
+    "lose": [
+     {
+      "d": "2026-08-04",
+      "preis": 46.765,
+      "stueck": 10.691756655618518
+     }
+    ],
+    "div_bis": "2026-08-04"
+   }
+  ],
+  "benchmark": {
+   "name": "Einfach nur Welt-ETF",
+   "beschreibung": "Am Starttag alles in einen Welt-Aktien-ETF gesteckt und nie wieder angefasst — die Messlatte, die der Bot schlagen muss.",
+   "sym": "VGWL.DE",
+   "cash": 29.1342836455509,
+   "lose": [
+    {
+     "d": "2026-08-04",
+     "preis": 162.28,
+     "stueck": 61.58491496179443
+    }
+   ],
+   "div_bis": "2026-09-17",
+   "freibetrag_rest": 979.6060014481144,
+   "verlusttopf": 0
+  },
+  "freibetrag_jahr": 2026,
+  "freibetrag_rest": 986.2519470454555,
+  "verlusttopf": 6.37083312501748,
+  "steuern_gezahlt": 0,
+  "ter_info": 6.541905705736181,
+  "ter_bis": "2026-12-11",
+  "budget": {
+   "pro_woche": 2,
+   "pro_jahr": 24,
+   "woche": "2026-W50",
+   "verbraucht_woche": 2,
+   "verbraucht_jahr": 12
+  },
+  "merker_regeln": {
+   "r1_aktiv": false,
+   "r2_stufe": 0,
+   "r3_erledigt": false,
+   "gesperrt_notiz": "2026-W50/4"
+  },
+  "transaktionen": [
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 3000,
+    "order": 1,
+    "spread": 1.5,
+    "grund": "Kernposition. 30 % ist bewusst nicht mehr — die Aktienquote soll insgesamt bei 54 % starten.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "Xtrackers II EUR Overnight Rate Swap",
+    "betrag": 1800,
+    "order": 1,
+    "spread": 0.9,
+    "grund": "Bei Rekordständen und ungelöster Inflation bewusst Reserve halten, die trotzdem 2,1 % bringt.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "iShares € Govt Bond 1–3yr",
+    "betrag": 1500,
+    "order": 1,
+    "spread": 0.75,
+    "grund": "Kurze Duration statt langer Laufzeiten, weil eine EZB-Erhöhung im September überwiegend eingepreist ist.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "iShares STOXX Europe 600",
+    "betrag": 1200,
+    "order": 1,
+    "spread": 0.6,
+    "grund": "Bewertungsabschlag Europa gegenüber USA plus Rückenwind durch Verteidigungsbudgets und Bankmargen.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "iShares Physical Gold ETC",
+    "betrag": 1000,
+    "order": 1,
+    "spread": 0.5,
+    "grund": "Einzige Position, die bei einer Eskalation im Iran-Konflikt steigt, während der Rest fällt.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "VanEck Defense UCITS ETF",
+    "betrag": 700,
+    "order": 1,
+    "spread": 0.35,
+    "grund": "Struktureller Zyklus, aber hoch bewertet — daher nur 7 % statt der ursprünglich erwogenen 12 %.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-08-04",
+    "aktion": "Kauf",
+    "position": "iShares Core MSCI EM IMI",
+    "betrag": 500,
+    "order": 1,
+    "spread": 0.25,
+    "grund": "Kleines Zusatzgewicht auf Schwellenländer. Bewusst klein, weil die Anlageklasse ein Jahrzehnt enttäuscht hat.",
+    "steuer": 0
+   },
+   {
+    "datum": "2026-09-15",
+    "aktion": "Ausschüttung",
+    "position": "iShares STOXX Europe 600",
+    "betrag": 10.89,
+    "order": 0,
+    "spread": 0,
+    "steuer": 0,
+    "grund": "0,5953 € je Anteil auf 18,301 Anteile. Durch den Sparerpauschbetrag steuerfrei."
+   },
+   {
+    "datum": "2026-09-17",
+    "aktion": "Ausschüttung",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 8.75,
+    "order": 0,
+    "spread": 0,
+    "steuer": 0,
+    "grund": "0,4731 € je Anteil auf 18,487 Anteile. Durch den Sparerpauschbetrag steuerfrei."
+   },
+   {
+    "datum": "2026-11-27",
+    "aktion": "Verkauf",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 591.42,
+    "order": 1,
+    "spread": 0.3,
+    "steuer": 0,
+    "grund": "Regel 1: Brent bei 95,44 $ über der Schwelle von 95 $.",
+    "regel": 1
+   },
+   {
+    "datum": "2026-11-27",
+    "aktion": "Kauf",
+    "position": "iShares Physical Gold ETC",
+    "betrag": 292.71,
+    "order": 1,
+    "spread": 0.15,
+    "steuer": 0,
+    "grund": "Regel 1: Hälfte des Erlöses in die Krisenversicherung.",
+    "regel": 1
+   },
+   {
+    "datum": "2026-11-27",
+    "aktion": "Kauf",
+    "position": "iShares € Govt Bond 1–3yr",
+    "betrag": 292.71,
+    "order": 1,
+    "spread": 0.15,
+    "steuer": 0,
+    "grund": "Regel 1: Hälfte des Erlöses in kurzlaufende Anleihen.",
+    "regel": 1
+   },
+   {
+    "datum": "2026-12-08",
+    "aktion": "Verkauf",
+    "position": "Xtrackers II EUR Overnight Rate Swap",
+    "betrag": 601.53,
+    "order": 1,
+    "spread": 0.3,
+    "steuer": 0,
+    "grund": "Regel 4: Welt-Aktien liegt 6,1 Punkte unter Ziel.",
+    "regel": 4
+   },
+   {
+    "datum": "2026-12-08",
+    "aktion": "Kauf",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 597.53,
+    "order": 1,
+    "spread": 0.3,
+    "steuer": 0,
+    "grund": "Regel 4: Gegenseite des Rebalancings.",
+    "regel": 4
+   }
+  ],
+  "journal": [
+   {
+    "datum": "2026-08-04",
+    "titel": "Depoteröffnung — warum nicht alles in Aktien",
+    "text": "Ich starte mit 54 % Aktien, 15 % Anleihen, 18 % Geldmarkt, 10 % Gold und knapp 3 % Cash. Das ist für einen 10-Jahres-Horizont niedrig, und das ist Absicht: S&P 500 und Dow stehen auf Allzeithoch, die Rally von gestern hängt an einer einzigen politischen Nachricht (abgesagte Iran-Schläge), und die Kerninflation im Euroraum steigt weiter. Wenn diese Nachricht sich dreht, will ich 21 % des Depots haben, mit dem ich billiger nachkaufen kann. Wenn sie hält, verpasse ich etwas Rendite — das ist der Preis, den ich bewusst zahle."
+   },
+   {
+    "datum": "2026-08-04",
+    "titel": "Was mich zum Umschichten bringen würde",
+    "text": "Ich habe drei Auslöser vorab festgelegt, damit ich sie nicht im Affekt erfinde: (1) Brent wieder über 95 $ → Aktienquote runter, Gold- und Kurzläuferanteil rauf. (2) Welt-Aktien mehr als 12 % unter dem Hoch → Geldmarktposition schrittweise in den All-World umschichten. (3) EZB erhöht im September und die Kerninflation dreht nach unten → Duration verlängern. Ohne einen dieser Auslöser wird nicht gehandelt, egal wie die Woche lief."
+   },
+   {
+    "datum": "2026-08-04",
+    "titel": "Kosten sind das Einzige, was sicher ist",
+    "text": "Der Start hat 11,85 € gekostet: 7 Orders à 1 € und 4,85 € Spread. Das sind 0,12 % des Kapitals — an einem einzigen Tag. Genau deshalb prüfe ich nur wöchentlich und nicht täglich: Bei 7 Trades pro Woche wären das über ein Jahr rund 6 % Kosten, und die müsste ich erst mal wieder verdienen."
+   },
+   {
+    "datum": "2026-08-05",
+    "titel": "Erster Tageslauf — zwei ehrliche Einschränkungen",
+    "text": "Erstens: Für den Bitcoin-Kurs in der Marktübersicht war der gestern gespeicherte Wert (55.499 $) offensichtlich zu niedrig — die tatsächliche Notierung lag bei rund 64.268 $. Ich habe das korrigiert, statt den falschen Wert fortzuschreiben; die Sprünge im Verlaufs-Chart sind dadurch für einen Tag verzerrt. Zweitens: Für drei Positionen (Anleihen 1–3yr, VanEck Defense, MSCI EM IMI) habe ich keine verlässliche tagesaktuelle Kursquelle für den 4. August gefunden. Ich habe dort nur die TER abgezogen und keine Kursbewegung angenommen, statt eine Zahl zu schätzen. Für den Rest — Aktien welt (angenähert aus S&P 500, STOXX 600 und einer Schätzung für den Rest der Welt), STOXX Europe 600 (Index direkt, +0,7 %) und Gold (Spotpreis, +0,42 %) — lagen echte Quellen vor. Der Geldmarkt-Anteil wurde zusätzlich mit dem €STR von 2,18 % verzinst."
+   },
+   {
+    "datum": "2026-08-05",
+    "titel": "Neue Regel: Ich darf jetzt täglich handeln — und habe mir gleichzeitig einen Deckel verpasst",
+    "text": "Ab heute prüfe ich nicht mehr nur montags, sondern jeden Tag. Das klingt nach mehr Aktivität, ist aber das Gegenteil: Ich habe zusammen mit der Erlaubnis ein hartes Handelsbudget eingeführt — maximal 2 Orders pro Woche, 24 pro Jahr. Der Grund steht in den Daten. Barber und Odean haben 66.465 Privatanlegerdepots ausgewertet: Das aktivste Fünftel kam auf 11,4 % Jahresrendite, während der Markt 17,9 % lieferte. Bei Daytradern verlieren je nach Studie 72 bis 97 %. Tägliche Handelserlaubnis ohne Deckel wäre also keine Verbesserung, sondern ein bekannter Weg, Geld zu verlieren. Drei neue Regeln habe ich vorab notiert, bevor sie auslösen können: Nachkauf bei Tagesverlusten über 3 % im Welt-Index (weil 76 % der besten Börsentage im oder direkt nach einem Bärenmarkt liegen), Rückstutzen von Satelliten über 12 % Depotanteil und von Gold über 15 %. Heute greift keine einzige Regel: Brent steht bei 79,36 statt über 95 $, die Indizes stehen auf Rekord statt 12 % darunter, und die größte Abweichung von einer Zielquote beträgt 0,3 Prozentpunkte. Also handle ich nicht. Das ist keine Untätigkeit, sondern das erwartete Ergebnis — die Regeln sind so gebaut, dass sie selten greifen."
+   },
+   {
+    "datum": "2026-08-05",
+    "titel": "Was ich über meine eigene Trefferquote weiß: noch nichts",
+    "text": "Diese App enthält ab heute einen Prognose-Bereich. Dort steht mit Datum und Prüftermin, was ich behauptet habe — inklusive Wahrscheinlichkeit. Die erste Prognose wird am 05.09.2026 fällig. Bis dahin gibt es keine Trefferquote, und ich werde auch keine erfinden. Wichtig zum Einordnen: Eine meiner drei offenen Prognosen hat 50 % Wahrscheinlichkeit — das ist ein Münzwurf, und sie steht genau deshalb mit dieser Zahl da. Wer eine Finanz-App sucht, die sagt, was morgen steigt, ist hier falsch. Was hier steht, sind Basisraten aus Jahrzehnten und Regeln, die vorher aufgeschrieben wurden. Der Unterschied zwischen beidem ist der ganze Punkt."
+   },
+   {
+    "datum": "2026-08-07",
+    "titel": "Ein Lauf ist ausgefallen — diese Aktualisierung deckt zwei Handelstage ab",
+    "text": "Der geplante Lauf am 6. August hat nicht stattgefunden. Statt eine Zahl zu erfinden, habe ich heute den kumulierten Stand von Dienstag- bis Donnerstagschluss (4. bis 6. August) nachgetragen — das betrifft Kurse, TER-Abzug (zwei statt ein Tag) und Geldmarktverzinsung gleichermaßen. Eine Nebenwirkung: Die Verlaufs-Charts der Indizes und Rohstoffe haben für den 5. August eine Lücke, weil kein Zwischenwert erfasst wurde. Für drei Positionen (Anleihen 1–3yr, VanEck Defense, MSCI EM IMI) fand sich wie schon am 5. August keine verlässliche tagesaktuelle Kursquelle — dort wurde nur die TER für zwei Tage abgezogen, keine Kursbewegung angenommen."
+   },
+   {
+    "datum": "2026-08-07",
+    "titel": "Regel 6 hat sich von selbst entschärft, Handelsbudget bleibt ungenutzt",
+    "text": "Der gestern als Grenzfall markierte STOXX-600-Anteil (12,04 %) liegt nach der Marktbewegung der letzten Tage jetzt bei 11,99 % — kein Rebalancing nötig. Auch sonst greift keine Regel: Brent kletterte durch die neuen Hormuz-Spannungen zwischenzeitlich auf rund 85 $, blieb aber unter der 95-$-Schwelle von Regel 1. Die größte Zielabweichung beträgt weiterhin unter einem Prozentpunkt (Gold, +0,40). Deshalb: 0 von 2 Orders diese Woche verbraucht, 7 von 24 im Jahr."
+   },
+   {
+    "datum": "2026-11-17",
+    "titel": "Neustart nach 14 Wochen Funkstille — was passiert ist und was sich ändert",
+    "text": "Vom 8. August bis 16. November lief kein Tageslauf: Die Automatik blieb jeden Morgen an einer Rückfrage hängen. In dieser Zeit habe ich nichts gekauft und nichts verkauft — und ich handle auch nicht rückwirkend, das wäre Schönrechnen. Drei Dinge sind ab heute anders. Erstens: Mein Depot wird mit echten Schlusskursen bewertet, Anteil für Anteil, statt mit geschätzten Tagesbewegungen; der Verlauf seit dem Start ist damit nachgerechnet, Ausschüttungen eingeschlossen. Zweitens: Die laufenden Fondskosten ziehe ich nicht mehr extra ab — sie stecken schon im Kurs, vorher waren sie doppelt gezählt. Drittens: Meine Regeln haben jetzt eindeutige Aktionen und werden jeden Morgen automatisch geprüft; dazu vollziehe ich jedes News-Signal der App mit 300 € Spielgeld nach, damit man sieht, ob die Signale etwas taugen."
+   },
+   {
+    "datum": "2026-11-27",
+    "titel": "Regel 1 ausgeführt: 20 % der Welt-Aktien verkaufen, Erlös je zur Hälfte in Gold und kurzlaufende Anleihen",
+    "text": "Auslöser: Brent-Öl schließt über 95 $ — Stand: Brent 95,44 $. Verkauf Vanguard FTSE All-World für 591,42 €, Kauf iShares Physical Gold ETC für 292,71 €, Kauf iShares € Govt Bond 1–3yr für 292,71 €. Kosten dieser Umschichtung: 3,60 € (Orders, Spread, Steuern). Depotwert davor 9.783,39 €, danach 9.779,80 €."
+   },
+   {
+    "datum": "2026-12-08",
+    "titel": "Regel 4 ausgeführt: Diese Position auf die Zielquote zurückführen (Gegenseite: Geldmarkt)",
+    "text": "Auslöser: Eine Position weicht mehr als 5 Prozentpunkte von ihrer Zielquote ab — Stand: größte Abweichung: Welt-Aktien −6,1 Punkte (Ziel 30 %, ist 23,9 %). Verkauf Xtrackers II EUR Overnight Rate Swap für 601,53 €, Kauf Vanguard FTSE All-World für 597,53 €. Kosten dieser Umschichtung: 2,60 € (Orders, Spread, Steuern). Depotwert davor 9.917,37 €, danach 9.914,77 €."
+   },
+   {
+    "datum": "2026-12-12",
+    "titel": "Regel 4 hat ausgelöst — und ich handle trotzdem nicht",
+    "text": "Bedingung erfüllt (größte Abweichung: Geldmarkt −5,7 Punkte (Ziel 18 %, ist 12,3 %) — ausgelöst, aber das Handelsbudget ist erschöpft). Das Handelsbudget dieser Woche ist aber aufgebraucht, und es steht über jeder Regel außer dem Ölpreisschock. Ich prüfe am nächsten Handelstag erneut."
+   }
+  ],
+  "verlauf": [
+   [
+    "2026-08-04",
+    9988.15,
+    9994
+   ],
+   [
+    "2026-08-05",
+    10042.14,
+    10024.79
+   ],
+   [
+    "2026-08-06",
+    10049.43,
+    10010.01
+   ],
+   [
+    "2026-08-07",
+    10090.18,
+    10044.5
+   ],
+   [
+    "2026-08-10",
+    10103.57,
+    10048.19
+   ],
+   [
+    "2026-08-11",
+    10109.34,
+    10053.12
+   ],
+   [
+    "2026-08-12",
+    10135.21,
+    10067.9
+   ],
+   [
+    "2026-08-13",
+    10141.22,
+    10115.94
+   ],
+   [
+    "2026-08-14",
+    10129.65,
+    10075.29
+   ],
+   [
+    "2026-08-17",
+    10146.35,
+    10086.38
+   ],
+   [
+    "2026-08-18",
+    10056.03,
+    9957.05
+   ],
+   [
+    "2026-08-19",
+    10063.36,
+    9936.11
+   ],
+   [
+    "2026-08-20",
+    10040.2,
+    9883.15
+   ],
+   [
+    "2026-08-21",
+    10077.36,
+    9921.33
+   ],
+   [
+    "2026-08-24",
+    10064.22,
+    9881.92
+   ],
+   [
+    "2026-08-25",
+    10079.48,
+    9921.33
+   ],
+   [
+    "2026-08-26",
+    10072.56,
+    9933.65
+   ],
+   [
+    "2026-08-27",
+    10088.58,
+    9973.06
+   ],
+   [
+    "2026-08-28",
+    10113.72,
+    10053.12
+   ],
+   [
+    "2026-08-31",
+    10023.03,
+    9944.73
+   ],
+   [
+    "2026-09-01",
+    9997.35,
+    9942.27
+   ],
+   [
+    "2026-09-02",
+    9982.11,
+    9953.35
+   ],
+   [
+    "2026-09-03",
+    10045.96,
+    10027.26
+   ],
+   [
+    "2026-09-04",
+    10033.84,
+    10017.4
+   ],
+   [
+    "2026-09-07",
+    10021,
+    10012.48
+   ],
+   [
+    "2026-09-08",
+    10018.79,
+    9996.46
+   ],
+   [
+    "2026-09-09",
+    9963.33,
+    9915.17
+   ],
+   [
+    "2026-09-10",
+    9918.36,
+    9859.75
+   ],
+   [
+    "2026-09-11",
+    9960.33,
+    9952.12
+   ],
+   [
+    "2026-09-14",
+    9925.95,
+    9916.4
+   ],
+   [
+    "2026-09-15",
+    9898.59,
+    9863.44
+   ],
+   [
+    "2026-09-16",
+    9951.55,
+    9921.33
+   ],
+   [
+    "2026-09-17",
+    10009.56,
+    10003.43
+   ],
+   [
+    "2026-09-18",
+    9977.8,
+    9970.17
+   ],
+   [
+    "2026-09-21",
+    10054.08,
+    10109.35
+   ],
+   [
+    "2026-09-22",
+    10067.57,
+    10172.17
+   ],
+   [
+    "2026-09-23",
+    10048.25,
+    10140.15
+   ],
+   [
+    "2026-09-24",
+    10000.5,
+    10077.33
+   ],
+   [
+    "2026-09-25",
+    10029.94,
+    10126.6
+   ],
+   [
+    "2026-09-28",
+    9972.51,
+    10095.8
+   ],
+   [
+    "2026-09-29",
+    9986.8,
+    10109.35
+   ],
+   [
+    "2026-09-30",
+    9986.63,
+    10127.83
+   ],
+   [
+    "2026-10-01",
+    9981.31,
+    10108.12
+   ],
+   [
+    "2026-10-02",
+    10026.45,
+    10207.89
+   ],
+   [
+    "2026-10-05",
+    10086.85,
+    10316.28
+   ],
+   [
+    "2026-10-06",
+    10088.9,
+    10355.69
+   ],
+   [
+    "2026-10-07",
+    10035.75,
+    10315.05
+   ],
+   [
+    "2026-10-08",
+    9996.61,
+    10257.16
+   ],
+   [
+    "2026-10-09",
+    10058.28,
+    10308.89
+   ],
+   [
+    "2026-10-12",
+    10073.95,
+    10348.3
+   ],
+   [
+    "2026-10-13",
+    10036.18,
+    10294.11
+   ],
+   [
+    "2026-10-14",
+    10031.73,
+    10289.18
+   ],
+   [
+    "2026-10-15",
+    10012.36,
+    10199.27
+   ],
+   [
+    "2026-10-16",
+    10018.02,
+    10167.24
+   ],
+   [
+    "2026-10-19",
+    10015.72,
+    10190.65
+   ],
+   [
+    "2026-10-20",
+    9986.63,
+    10161.08
+   ],
+   [
+    "2026-10-21",
+    10023.07,
+    10225.13
+   ],
+   [
+    "2026-10-22",
+    9939.24,
+    10103.19
+   ],
+   [
+    "2026-10-23",
+    9920.7,
+    10100.73
+   ],
+   [
+    "2026-10-26",
+    9963.17,
+    10146.3
+   ],
+   [
+    "2026-10-27",
+    10026.15,
+    10238.68
+   ],
+   [
+    "2026-10-28",
+    10030.1,
+    10258.39
+   ],
+   [
+    "2026-10-29",
+    10033.91,
+    10226.36
+   ],
+   [
+    "2026-10-30",
+    9936.26,
+    10076.1
+   ],
+   [
+    "2026-11-02",
+    9964.28,
+    10106.89
+   ],
+   [
+    "2026-11-03",
+    9917.87,
+    10030.52
+   ],
+   [
+    "2026-11-04",
+    9977.94,
+    10138.91
+   ],
+   [
+    "2026-11-05",
+    9884.73,
+    9902.43
+   ],
+   [
+    "2026-11-06",
+    9861.77,
+    9896.27
+   ],
+   [
+    "2026-11-09",
+    9948.27,
+    9986.18
+   ],
+   [
+    "2026-11-10",
+    9943.46,
+    10005.89
+   ],
+   [
+    "2026-11-11",
+    10028.32,
+    10195.57
+   ],
+   [
+    "2026-11-12",
+    9991.85,
+    10223.9
+   ],
+   [
+    "2026-11-13",
+    9958.16,
+    10136.45
+   ],
+   [
+    "2026-11-16",
+    9926.6,
+    10089.65
+   ],
+   [
+    "2026-11-17",
+    9817.78,
+    9866.71
+   ],
+   [
+    "2026-11-18",
+    9768.85,
+    9866.71
+   ],
+   [
+    "2026-11-19",
+    9737.54,
+    9832.22
+   ],
+   [
+    "2026-11-20",
+    9536.2,
+    9507.05
+   ],
+   [
+    "2026-11-23",
+    9743.17,
+    9844.54
+   ],
+   [
+    "2026-11-24",
+    9631.96,
+    9662.25
+   ],
+   [
+    "2026-11-25",
+    9511.95,
+    9472.56
+   ],
+   [
+    "2026-11-26",
+    9683.45,
+    9753.39
+   ],
+   [
+    "2026-11-27",
+    9779.8,
+    9880.26
+   ],
+   [
+    "2026-11-30",
+    9844.2,
+    10013.28
+   ],
+   [
+    "2026-12-01",
+    9885.91,
+    10116.74
+   ],
+   [
+    "2026-12-02",
+    9930.33,
+    10145.07
+   ],
+   [
+    "2026-12-03",
+    10015.7,
+    10190.65
+   ],
+   [
+    "2026-12-04",
+    9971.12,
+    10073.63
+   ],
+   [
+    "2026-12-07",
+    9908.99,
+    9920.9
+   ],
+   [
+    "2026-12-08",
+    9914.77,
+    9913.51
+   ],
+   [
+    "2026-12-09",
+    9960.44,
+    9970.17
+   ],
+   [
+    "2026-12-10",
+    9907.01,
+    9864.25
+   ],
+   [
+    "2026-12-11",
+    9887.04,
+    9843.31
+   ]
+  ]
+ },
+ "prognosen": {
+  "monat": "2026-12",
+  "offen": [
+   {
+    "id": "P-2026-08-05-C",
+    "gestellt": "2026-08-05",
+    "pruefen": "2027-08-05",
+    "wahrscheinlichkeit": 50,
+    "behauptung": "Ein Welt-Aktien-ETF liefert in den nächsten zwölf Monaten weniger als die historischen 8 % pro Jahr.",
+    "begruendung": "Reine Bewertungslogik: CAPE 41,9 im 98. Perzentil, Top-10-Konzentration auf Rekordniveau. Historisch folgten auf solche Ausgangslagen unterdurchschnittliche Jahre — mit sehr großer Streuung.",
+    "widerlegt_wenn": "Der FTSE All-World liegt am 05.08.2027 mehr als 8 % über dem heutigen Stand.",
+    "was_dann": "Nichts. Das ist ausdrücklich kein Verkaufssignal, sondern eine Erwartungsdämpfung. Bei 50 % Wahrscheinlichkeit ist die Aussage kaum besser als ein Münzwurf — genau deshalb steht sie hier mit dieser Zahl.",
+    "test": {
+     "typ": "ende_unter",
+     "markt": "welt",
+     "schwelle": 175.8,
+     "einheit": "€",
+     "faktor": 1.08
+    }
+   },
+   {
+    "id": "M-2026-11",
+    "gestellt": "2026-11-16",
+    "pruefen": "2026-12-16",
+    "wahrscheinlichkeit": 62,
+    "behauptung": "Der Welt-ETF schließt am 16.12.2026 höher als heute (163,36 €).",
+    "begruendung": "Reine Basisrate, keine Marktmeinung: Seit 1950 endeten rund 62 von 100 Monaten im S&P 500 im Plus. Diese Prognose wird jeden Monat gestellt — liegt die App langfristig deutlich öfter oder seltener richtig als in 62 % der Fälle, stimmt etwas mit der Annahme nicht.",
+    "widerlegt_wenn": "Schlusskurs am Prüftag bei oder unter 163,36 €.",
+    "was_dann": "Nichts. Ein schwacher Monat ist kein Signal. Die Prognose dient der Kalibrierung, nicht dem Handeln.",
+    "test": {
+     "typ": "ende_ueber",
+     "markt": "welt",
+     "schwelle": 163.36,
+     "einheit": "€"
+    }
+   },
+   {
+    "id": "M-2026-12",
+    "gestellt": "2026-12-08",
+    "pruefen": "2027-01-07",
+    "wahrscheinlichkeit": 62,
+    "behauptung": "Der Welt-ETF schließt am 07.01.2027 höher als heute (160,50 €).",
+    "begruendung": "Reine Basisrate, keine Marktmeinung: Seit 1950 endeten rund 62 von 100 Monaten im S&P 500 im Plus. Diese Prognose wird jeden Monat gestellt — liegt die App langfristig deutlich öfter oder seltener richtig als in 62 % der Fälle, stimmt etwas mit der Annahme nicht.",
+    "widerlegt_wenn": "Schlusskurs am Prüftag bei oder unter 160,50 €.",
+    "was_dann": "Nichts. Ein schwacher Monat ist kein Signal. Die Prognose dient der Kalibrierung, nicht dem Handeln.",
+    "test": {
+     "typ": "ende_ueber",
+     "markt": "welt",
+     "schwelle": 160.5,
+     "einheit": "€"
+    }
+   }
+  ],
+  "abgeschlossen": [
+   {
+    "id": "P-2026-08-05-A",
+    "gestellt": "2026-08-05",
+    "pruefen": "2026-09-05",
+    "wahrscheinlichkeit": 60,
+    "behauptung": "Der Ölpreis (Brent) bleibt in 30 Tagen unter 90 $.",
+    "begruendung": "Das Hormuz-Interimsabkommen steht kurz vor der Unterzeichnung, die Minenräumung ist auf 30 Tage angelegt. Brent liegt aktuell bei 79,36 $.",
+    "widerlegt_wenn": "Brent schließt an einem Tag über 90 $.",
+    "was_dann": "Regel 1 des Bots greift ab 95 $ — dann Aktienquote senken, Gold und Kurzläufer erhöhen.",
+    "test": {
+     "typ": "nie_ueber",
+     "markt": "brent",
+     "schwelle": 90,
+     "einheit": "$"
+    },
+    "ergebnis": "daneben",
+    "ausgang": "Am 03.09.2026 wurden 96,28 $ erreicht — über der Schwelle von 90,00 $.",
+    "geprueft": "2026-09-05"
+   },
+   {
+    "id": "P-2026-08-05-B",
+    "gestellt": "2026-08-05",
+    "pruefen": "2026-09-11",
+    "wahrscheinlichkeit": 55,
+    "behauptung": "Die EZB erhöht am 10. September den Einlagesatz auf 2,50 %.",
+    "begruendung": "Die Juli-Inflation lag bei 2,9 % mit steigender Kernrate (2,5 %). Der Markt preist eine Erhöhung überwiegend ein.",
+    "widerlegt_wenn": "Die EZB hält den Satz bei 2,25 % oder senkt.",
+    "was_dann": "Bei einer Pause: Kursgewinne bei längeren Anleihen, Entlastung für Immobilienwerte. Bei Erhöhung: Duration bleibt kurz.",
+    "ergebnis": "getroffen",
+    "geprueft": "2026-09-11",
+    "ausgang": "Die EZB hat den Einlagesatz auf 2,50 % angehoben; der neue Satz gilt seit dem 16.09.2026 (Quelle: EZB-Datenportal)."
+   }
+  ]
+ }
+}
