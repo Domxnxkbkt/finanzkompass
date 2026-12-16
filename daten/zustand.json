@@ -1,8 +1,8 @@
 {
- "lauf": 17,
+ "lauf": 18,
  "merker": {
   "dfr": 2.5,
-  "estr": 2.442,
+  "estr": 2.443,
   "infl": [
    "2026-11",
    3.7
@@ -71,7 +71,7 @@
   "name": "SOFUS",
   "start_kapital": 10000,
   "start_datum": "2026-08-04",
-  "cash": 313.04274213158146,
+  "cash": 316.5956535239865,
   "positionen": [
    {
     "id": "welt",
@@ -166,7 +166,7 @@
       "stueck": 18.301052310507856
      }
     ],
-    "div_bis": "2026-09-15"
+    "div_bis": "2026-12-15"
    },
    {
     "id": "gold",
@@ -252,10 +252,10 @@
   },
   "freibetrag_jahr": 2026,
   "freibetrag_rest": 986.2519470454555,
-  "verlusttopf": 19.448412620887613,
+  "verlusttopf": 16.961374646204067,
   "steuern_gezahlt": 0,
-  "ter_info": 6.697115672577036,
-  "ter_bis": "2026-12-14",
+  "ter_info": 6.74666168071279,
+  "ter_bis": "2026-12-15",
   "budget": {
    "pro_woche": 2,
    "pro_jahr": 24,
@@ -267,7 +267,7 @@
    "r1_aktiv": false,
    "r2_stufe": 0,
    "r3_erledigt": false,
-   "gesperrt_notiz": "2026-W50/4"
+   "gesperrt_notiz": "2026-W51/4"
   },
   "transaktionen": [
    {
@@ -436,6 +436,16 @@
     "steuer": 0,
     "grund": "Regel 4: Gegenseite des Rebalancings.",
     "regel": 4
+   },
+   {
+    "datum": "2026-12-15",
+    "aktion": "Ausschüttung",
+    "position": "iShares STOXX Europe 600",
+    "betrag": 3.55,
+    "order": 0,
+    "spread": 0,
+    "steuer": 0,
+    "grund": "0,1941 € je Anteil auf 18,301 Anteile. Durch den Sparerpauschbetrag steuerfrei."
    }
   ],
   "journal": [
@@ -503,6 +513,11 @@
     "datum": "2026-12-14",
     "titel": "Regel 4 ausgeführt: Diese Position auf die Zielquote zurückführen (Gegenseite: Geldmarkt)",
     "text": "Auslöser: Eine Position weicht mehr als 5 Prozentpunkte von ihrer Zielquote ab — Stand: größte Abweichung: Geldmarkt −5,7 Punkte (Ziel 18 %, ist 12,3 %). Verkauf Vanguard FTSE All-World für 561,38 €, Kauf Xtrackers II EUR Overnight Rate Swap für 557,38 €. Kosten dieser Umschichtung: 2,56 € (Orders, Spread, Steuern). Depotwert davor 9.860,47 €, danach 9.857,91 €."
+   },
+   {
+    "datum": "2026-12-16",
+    "titel": "Regel 4 hat ausgelöst — und ich handle trotzdem nicht",
+    "text": "Bedingung erfüllt (größte Abweichung: Welt-Aktien −6,1 Punkte (Ziel 30 %, ist 23,9 %) — ausgelöst, aber das Handelsbudget ist erschöpft). Das Handelsbudget dieser Woche ist aber aufgebraucht, und es steht über jeder Regel außer dem Ölpreisschock. Ich prüfe am nächsten Handelstag erneut."
    }
   ],
   "verlauf": [
@@ -980,6 +995,11 @@
     "2026-12-14",
     9857.91,
     9817.44
+   ],
+   [
+    "2026-12-15",
+    9807.63,
+    9661.01
    ]
   ]
  },
