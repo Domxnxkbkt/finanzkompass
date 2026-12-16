@@ -1,15 +1,15 @@
 {
  "version": 2,
- "stand": "2026-12-16T01:27:51.871Z",
+ "stand": "2026-12-16T16:14:49.239Z",
  "lauf_datum": "2026-12-16",
- "lauf_uhr": "02:27",
- "lauf": 18,
+ "lauf_uhr": "17:14",
+ "lauf": 19,
  "kurs_datum": "2026-12-15",
  "platz": {
-  "gold": "3.715",
-  "brent": "81,88",
-  "btc": "44.516",
-  "btc_unter_hoch": "49",
+  "gold": "3.738",
+  "brent": "83,17",
+  "btc": "42.732",
+  "btc_unter_hoch": "51",
   "estr_netto": "2,3",
   "inflation": "3,7",
   "kurz_rendite": "2,6",
@@ -26,7 +26,7 @@
    "gruppe": "aktien",
    "einheit": "€",
    "nk": 2,
-   "wert": 156.4,
+   "wert": 156.39999389648438,
    "delta": -1.6,
    "pp": false,
    "monat": -4.26,
@@ -178,7 +178,7 @@
    "gruppe": "aktien",
    "einheit": "Pkt",
    "nk": 0,
-   "wert": 23106.427734375,
+   "wert": 23106.4296875,
    "delta": -0.87,
    "pp": false,
    "monat": -8.08,
@@ -254,7 +254,7 @@
    "gruppe": "aktien",
    "einheit": "Pkt",
    "nk": 0,
-   "wert": 25141.77,
+   "wert": 25141.76953125,
    "delta": -0.85,
    "pp": false,
    "monat": -5.48,
@@ -330,7 +330,7 @@
    "gruppe": "aktien",
    "einheit": "Pkt",
    "nk": 1,
-   "wert": 634.71,
+   "wert": 634.7100219726562,
    "delta": -1.16,
    "pp": false,
    "monat": -4.17,
@@ -482,11 +482,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 3715.10009765625,
-   "delta": 0.69,
+   "wert": 3738.10009765625,
+   "delta": 1.31,
    "pp": false,
-   "monat": -4.41,
-   "unterHoch": 30.15,
+   "monat": -3.81,
+   "unterHoch": 29.71,
    "datum": "2026-12-15",
    "verlauf": [
     4376.4,
@@ -548,7 +548,7 @@
     3745.8,
     3743.7,
     3689.6,
-    3715.1
+    3738.1
    ]
   },
   {
@@ -558,11 +558,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 2,
-   "wert": 81.87999725341797,
-   "delta": -3.42,
+   "wert": 83.16999816894531,
+   "delta": -1.9,
    "pp": false,
-   "monat": -14.57,
-   "unterHoch": 30.82,
+   "monat": -13.22,
+   "unterHoch": 29.73,
    "datum": "2026-12-15",
    "verlauf": [
     99.25,
@@ -624,7 +624,7 @@
     90.18,
     84.77,
     84.78,
-    81.88
+    83.17
    ]
   },
   {
@@ -634,14 +634,13 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 44515.578125,
-   "delta": -2.58,
+   "wert": 42732.328125,
+   "delta": -3.4,
    "pp": false,
-   "monat": -25.49,
-   "unterHoch": 48.6,
+   "monat": -29.23,
+   "unterHoch": 50.66,
    "datum": "2026-12-16",
    "verlauf": [
-    81382.1,
     82017.6,
     81853.5,
     82941,
@@ -700,7 +699,8 @@
     47602.1,
     47585.8,
     45696.6,
-    44515.6
+    44234.4,
+    42732.3
    ]
   },
   {
@@ -710,11 +710,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 4,
-   "wert": 1.0764262676239014,
-   "delta": 0.2,
+   "wert": 1.0694043636322021,
+   "delta": -0.46,
    "pp": false,
-   "monat": -2.13,
-   "unterHoch": 10.43,
+   "monat": -2.77,
+   "unterHoch": 11.01,
    "datum": "2026-12-16",
    "verlauf": [
     1.13819,
@@ -776,7 +776,7 @@
     1.07619,
     1.07849,
     1.07432,
-    1.07643
+    1.0694
    ]
   },
   {
@@ -786,7 +786,7 @@
    "gruppe": "zinsen",
    "einheit": "%",
    "nk": 2,
-   "wert": 4.8389997482299805,
+   "wert": 4.839000225067139,
    "delta": -0.02,
    "pp": true,
    "monat": null,
@@ -939,11 +939,10 @@
    "einheit": "%",
    "nk": 2,
    "wert": 3.16,
-   "delta": -0.01,
+   "delta": 0,
    "pp": true,
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "verlauf": [
-    3.45,
     3.52,
     3.57,
     3.61,
@@ -1002,6 +1001,7 @@
     3.23,
     3.2,
     3.17,
+    3.16,
     3.16
    ]
   },
@@ -1029,7 +1029,7 @@
    "wert": 2.443,
    "delta": null,
    "pp": true,
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "hinweis": "dem folgen Geldmarkt-ETFs",
    "verlauf": []
   },
@@ -1050,9 +1050,9 @@
  ],
  "lage": {
   "titel": "Welt-Aktien geben nach (−1,6 %) — Ampel gelb",
-  "text": "Der weltweite Aktienmarkt schloss am 15.12.2026 −1,60 % und liegt 6,7 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −4,3 %. DAX −0,9 %, S&P 500 −1,3 %. Brent-Öl kostet 81,88 $, Gold 3.715 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "text": "Der weltweite Aktienmarkt schloss am 15.12.2026 −1,60 % und liegt 6,7 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −4,3 %. DAX −0,9 %, S&P 500 −1,3 %. Brent-Öl kostet 83,17 $, Gold 3.738 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "auto_titel": "Welt-Aktien geben nach (−1,6 %) — Ampel gelb",
-  "auto_text": "Der weltweite Aktienmarkt schloss am 15.12.2026 −1,60 % und liegt 6,7 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −4,3 %. DAX −0,9 %, S&P 500 −1,3 %. Brent-Öl kostet 81,88 $, Gold 3.715 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "auto_text": "Der weltweite Aktienmarkt schloss am 15.12.2026 −1,60 % und liegt 6,7 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es −4,3 %. DAX −0,9 %, S&P 500 −1,3 %. Brent-Öl kostet 83,17 $, Gold 3.738 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "vonKI": false
  },
  "barometer": {
@@ -1076,8 +1076,8 @@
    },
    {
     "name": "Ölpreis",
-    "wert": 30,
-    "ist": "Brent 81,88 $"
+    "wert": 33,
+    "ist": "Brent 83,17 $"
    },
    {
     "name": "Inflation",
@@ -1127,7 +1127,7 @@
     "name": "Energiepreis",
     "gewicht": 2,
     "regel": "Brent über 95 $ → rot · 80 bis 95 $ → gelb · darunter grün",
-    "ist": "Brent 81,88 $",
+    "ist": "Brent 83,17 $",
     "ampel": "gelb",
     "text": "Erhöht, aber kein Schock. Die Energiepreise bleiben der Punkt, an dem die Lage am schnellsten kippen kann."
    },
@@ -1244,7 +1244,7 @@
   },
   {
    "stufe": "info",
-   "titel": "Bitcoin 49 % unter seinem Jahreshoch",
+   "titel": "Bitcoin 51 % unter seinem Jahreshoch",
    "text": "Rückgänge dieser Größe sind bei Krypto der Normalfall, nicht die Ausnahme. Deshalb gilt die Grenze: höchstens ein kleiner einstelliger Prozentanteil, und nur Geld, dessen Verlust nichts an deinem Plan ändert.",
    "regel": "Bitcoin mehr als 30 % unter 52-Wochen-Hoch",
    "betrifft": "Krypto"
@@ -1252,65 +1252,65 @@
  ],
  "news": [
   {
-   "titel": "Marktbericht: Der Markt bleibt angeschlagen",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
-   "zeit": "2026-12-15T17:18:13.000Z",
+   "titel": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+   "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+   "zeit": "2026-12-16T16:07:31.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
-   "zeit": "2026-12-15T15:19:00.000Z",
+   "titel": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+   "link": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+   "zeit": "2026-12-16T15:50:13.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
-   "zeit": "2026-12-15T15:18:13.000Z",
+   "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+   "zeit": "2026-12-16T15:27:13.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
-   "zeit": "2026-12-15T13:14:03.000Z",
+   "titel": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
+   "zeit": "2026-12-16T14:02:51.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
-   "zeit": "2026-12-15T13:02:35.000Z",
+   "titel": "Reiche verstärkt Gasvorsorge für den Winter",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
+   "zeit": "2026-12-16T13:16:05.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-   "zeit": "2026-12-15T10:19:02.000Z",
+   "titel": "Marktbericht: EZB vor weiterer Zinserhöhung",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+   "zeit": "2026-12-16T13:04:58.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "Update Wirtschaft vom 15.12.2026",
-   "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1701384.html",
-   "zeit": "2026-12-15T09:20:20.000Z",
+   "titel": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
+   "zeit": "2026-12-16T12:21:52.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
   },
   {
-   "titel": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-   "zeit": "2026-12-15T07:49:24.000Z",
+   "titel": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+   "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+   "zeit": "2026-12-16T11:59:54.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
@@ -1480,7 +1480,7 @@
    "e": 156.4,
    "d": -1.6,
    "m": -4.26,
-   "j": 11.32,
+   "j": 12.08,
    "a": 6.73,
    "dt": "2026-12-15",
    "v": [
@@ -1552,7 +1552,7 @@
    "e": 161.92,
    "d": -1.58,
    "m": -4.23,
-   "j": 12.87,
+   "j": 13.68,
    "a": 6.71,
    "dt": "2026-12-15",
    "v": [
@@ -1624,7 +1624,7 @@
    "e": 124.33,
    "d": -1.54,
    "m": -4.34,
-   "j": 12.57,
+   "j": 13.3,
    "a": 5.99,
    "dt": "2026-12-15",
    "v": [
@@ -1696,7 +1696,7 @@
    "e": 136.06,
    "d": -1.53,
    "m": -4.36,
-   "j": 12.68,
+   "j": 13.43,
    "a": 6.03,
    "dt": "2026-12-15",
    "v": [
@@ -1768,7 +1768,7 @@
    "e": 103.72,
    "d": -1.54,
    "m": -4.3,
-   "j": 12.9,
+   "j": 13.75,
    "a": 6.68,
    "dt": "2026-12-15",
    "v": [
@@ -1840,7 +1840,7 @@
    "e": 128.84,
    "d": -1.6,
    "m": -4.36,
-   "j": 13.46,
+   "j": 14.28,
    "a": 6.39,
    "dt": "2026-12-15",
    "v": [
@@ -1912,7 +1912,7 @@
    "e": 8.988,
    "d": -1.11,
    "m": -2.26,
-   "j": 16.55,
+   "j": 17.11,
    "a": 3.94,
    "dt": "2026-12-15",
    "v": [
@@ -1984,7 +1984,7 @@
    "e": 80.44,
    "d": -1.72,
    "m": -4.67,
-   "j": 15.71,
+   "j": 16.58,
    "a": 4.85,
    "dt": "2026-12-15",
    "v": [
@@ -2056,7 +2056,7 @@
    "e": 699.46,
    "d": -1.67,
    "m": -4.77,
-   "j": 12.49,
+   "j": 13.24,
    "a": 7.32,
    "dt": "2026-12-15",
    "v": [
@@ -2128,7 +2128,7 @@
    "e": 125.425,
    "d": -1.65,
    "m": -4.75,
-   "j": 12.52,
+   "j": 13.23,
    "a": 7.33,
    "dt": "2026-12-15",
    "v": [
@@ -2191,7 +2191,7 @@
     128,
     127.9,
     127.53,
-    125.42
+    125.43
    ]
   },
   "VUSA.DE": {
@@ -2200,7 +2200,7 @@
    "e": 122.825,
    "d": -1.63,
    "m": -4.76,
-   "j": 11.45,
+   "j": 12.21,
    "a": 7.33,
    "dt": "2026-12-15",
    "v": [
@@ -2263,7 +2263,7 @@
     125.25,
     125.24,
     124.86,
-    122.83
+    122.82
    ]
   },
   "EXSA.DE": {
@@ -2272,7 +2272,7 @@
    "e": 62.84,
    "d": -1.41,
    "m": -4.32,
-   "j": 9.1,
+   "j": 9.55,
    "a": 4.72,
    "dt": "2026-12-15",
    "v": [
@@ -2344,7 +2344,7 @@
    "e": 314.05,
    "d": -1.21,
    "m": -4.06,
-   "j": 11.94,
+   "j": 12.4,
    "a": 4.33,
    "dt": "2026-12-15",
    "v": [
@@ -2416,7 +2416,7 @@
    "e": 207.15,
    "d": -0.84,
    "m": -5.5,
-   "j": 3.29,
+   "j": 3.9,
    "a": 6.14,
    "dt": "2026-12-15",
    "v": [
@@ -2488,7 +2488,7 @@
    "e": 42.876,
    "d": -1.99,
    "m": -3.26,
-   "j": 14.26,
+   "j": 15.91,
    "a": 15.41,
    "dt": "2026-12-15",
    "v": [
@@ -2560,7 +2560,7 @@
    "e": 54.94,
    "d": -0.02,
    "m": 11.08,
-   "j": 7.2,
+   "j": 9.42,
    "a": 14.28,
    "dt": "2026-12-15",
    "v": [
@@ -2632,7 +2632,7 @@
    "e": 73.76,
    "d": -2.85,
    "m": -7.67,
-   "j": 42.17,
+   "j": 44.83,
    "a": 32.43,
    "dt": "2026-12-15",
    "v": [
@@ -2704,7 +2704,7 @@
    "e": 16.3,
    "d": -1.68,
    "m": -6.89,
-   "j": 17.96,
+   "j": 19.27,
    "a": 20.23,
    "dt": "2026-12-15",
    "v": [
@@ -2776,7 +2776,7 @@
    "e": 7.698,
    "d": 0.1,
    "m": -4.49,
-   "j": -4.88,
+   "j": -3.17,
    "a": 33.88,
    "dt": "2026-12-15",
    "v": [
@@ -2848,7 +2848,7 @@
    "e": 151.119,
    "d": 0.01,
    "m": 0.21,
-   "j": 2.18,
+   "j": 2.16,
    "a": 0,
    "dt": "2026-12-15",
    "v": [
@@ -2920,7 +2920,7 @@
    "e": 117.265,
    "d": 0.01,
    "m": 0.69,
-   "j": 1.38,
+   "j": 1.32,
    "a": 0,
    "dt": "2026-12-15",
    "v": [
@@ -2983,7 +2983,7 @@
     117.13,
     117.24,
     117.25,
-    117.27
+    117.26
    ]
   },
   "IBCA.DE": {
@@ -2992,7 +2992,7 @@
    "e": 140.71,
    "d": 0.05,
    "m": 0.71,
-   "j": -0.77,
+   "j": -0.78,
    "a": 1.53,
    "dt": "2026-12-15",
    "v": [
@@ -3064,7 +3064,7 @@
    "e": 107.8,
    "d": -0.05,
    "m": 2.35,
-   "j": -2.22,
+   "j": -2.38,
    "a": 3.34,
    "dt": "2026-12-15",
    "v": [
@@ -3136,7 +3136,7 @@
    "e": 117.925,
    "d": -0.11,
    "m": 1.08,
-   "j": -2.44,
+   "j": -2.42,
    "a": 3.05,
    "dt": "2026-12-15",
    "v": [
@@ -3199,7 +3199,7 @@
     117.92,
     117.89,
     118.06,
-    117.92
+    117.93
    ]
   },
   "PPFB.DE": {
@@ -3208,7 +3208,7 @@
    "e": 66.655,
    "d": 0.76,
    "m": -1.91,
-   "j": -5.96,
+   "j": -6.05,
    "a": 24.13,
    "dt": "2026-12-15",
    "v": [
@@ -3280,7 +3280,7 @@
    "e": 330.64,
    "d": 0.79,
    "m": -1.88,
-   "j": -5.93,
+   "j": -6.01,
    "a": 24.1,
    "dt": "2026-12-15",
    "v": [
@@ -3347,16 +3347,15 @@
    ]
   },
   "BTC-EUR": {
-   "k": 41343.73,
+   "k": 39980.36,
    "w": "EUR",
-   "e": 41343.73,
-   "d": -2.8,
-   "m": -24.15,
-   "j": -44.7,
-   "a": 46.19,
+   "e": 39980.36,
+   "d": -2.75,
+   "m": -27.36,
+   "j": -46.53,
+   "a": 47.96,
    "dt": "2026-12-16",
    "v": [
-    72413,
     73057,
     72995,
     73882,
@@ -3415,20 +3414,20 @@
     44150,
     44123,
     42536,
-    41344
+    41111,
+    39980
    ]
   },
   "ETH-EUR": {
-   "k": 1289.61,
+   "k": 1229.93,
    "w": "EUR",
-   "e": 1289.61,
-   "d": 0.14,
-   "m": -15.74,
-   "j": -48.88,
-   "a": 46.76,
+   "e": 1229.93,
+   "d": -4.08,
+   "m": -20.2,
+   "j": -51.25,
+   "a": 49.23,
    "dt": "2026-12-16",
    "v": [
-    2135.3,
     2145.6,
     2144.6,
     2179.5,
@@ -3487,13 +3486,14 @@
     1352,
     1362.6,
     1287.8,
-    1289.6
+    1282.2,
+    1229.9
    ]
   },
   "AAPL": {
    "k": 327.68,
    "w": "USD",
-   "e": 304.4147,
+   "e": 306.4136,
    "d": -1.5,
    "m": -8.02,
    "j": 19.33,
@@ -3565,7 +3565,7 @@
   "MSFT": {
    "k": 422.28,
    "w": "USD",
-   "e": 392.2981,
+   "e": 394.874,
    "d": -1.38,
    "m": -19.39,
    "j": -11.36,
@@ -3637,7 +3637,7 @@
   "NVDA": {
    "k": 119.22,
    "w": "USD",
-   "e": 110.7554,
+   "e": 111.4826,
    "d": -3.56,
    "m": -26.79,
    "j": -32.92,
@@ -3709,7 +3709,7 @@
   "AMZN": {
    "k": 250.87,
    "w": "USD",
-   "e": 233.0582,
+   "e": 234.5885,
    "d": -0.95,
    "m": -5.92,
    "j": 12.72,
@@ -3781,7 +3781,7 @@
   "GOOGL": {
    "k": 262.57,
    "w": "USD",
-   "e": 243.9275,
+   "e": 245.5292,
    "d": -1.51,
    "m": -11.22,
    "j": -14.35,
@@ -3853,7 +3853,7 @@
   "META": {
    "k": 657.72,
    "w": "USD",
-   "e": 611.0219,
+   "e": 615.0339,
    "d": -0.22,
    "m": 2.5,
    "j": 0.09,
@@ -3925,7 +3925,7 @@
   "TSLA": {
    "k": 366.18,
    "w": "USD",
-   "e": 340.1812,
+   "e": 342.4149,
    "d": 1,
    "m": -6.16,
    "j": -25.25,
@@ -3997,7 +3997,7 @@
   "AVGO": {
    "k": 349.95,
    "w": "USD",
-   "e": 325.1035,
+   "e": 327.2382,
    "d": 0.53,
    "m": 0.85,
    "j": 2.53,
@@ -4069,7 +4069,7 @@
   "AMD": {
    "k": 415.79,
    "w": "USD",
-   "e": 386.2689,
+   "e": 388.8052,
    "d": 1.78,
    "m": -22.15,
    "j": 98.78,
@@ -4141,7 +4141,7 @@
   "NFLX": {
    "k": 58.57,
    "w": "USD",
-   "e": 54.41153,
+   "e": 54.76881,
    "d": -1.41,
    "m": -5.76,
    "j": -38.07,
@@ -4213,7 +4213,7 @@
   "PLTR": {
    "k": 177.96,
    "w": "USD",
-   "e": 165.3248,
+   "e": 166.4104,
    "d": 1.18,
    "m": 5.93,
    "j": -5.21,
@@ -4285,7 +4285,7 @@
   "BRK-B": {
    "k": 554.25,
    "w": "USD",
-   "e": 514.8982,
+   "e": 518.2792,
    "d": -1.27,
    "m": -6.53,
    "j": 10.89,
@@ -4357,7 +4357,7 @@
   "LLY": {
    "k": 1347.48,
    "w": "USD",
-   "e": 1251.809,
+   "e": 1260.029,
    "d": -1.16,
    "m": -6.65,
    "j": 27.81,
@@ -4429,7 +4429,7 @@
   "JNJ": {
    "k": 255.67,
    "w": "USD",
-   "e": 237.5174,
+   "e": 239.077,
    "d": -1.49,
    "m": -10.53,
    "j": 22.15,
@@ -4501,7 +4501,7 @@
   "JPM": {
    "k": 290.41,
    "w": "USD",
-   "e": 269.7909,
+   "e": 271.5624,
    "d": -1.25,
    "m": -16.11,
    "j": -7.97,
@@ -4573,7 +4573,7 @@
   "V": {
    "k": 417.06,
    "w": "USD",
-   "e": 387.4487,
+   "e": 389.9928,
    "d": -2.71,
    "m": -2.04,
    "j": 20.85,
@@ -4645,7 +4645,7 @@
   "KO": {
    "k": 93.33,
    "w": "USD",
-   "e": 86.70357,
+   "e": 87.27288,
    "d": -0.11,
    "m": -5.96,
    "j": 32.63,
@@ -4717,7 +4717,7 @@
   "COST": {
    "k": 1011.81,
    "w": "USD",
-   "e": 939.9715,
+   "e": 946.1435,
    "d": -2.39,
    "m": -8.53,
    "j": 17.6,
@@ -4789,7 +4789,7 @@
   "TSM": {
    "k": 317.41,
    "w": "USD",
-   "e": 294.8739,
+   "e": 296.8101,
    "d": -1.79,
    "m": -20.39,
    "j": 10.65,
@@ -4864,7 +4864,7 @@
    "e": 183.58,
    "d": -0.24,
    "m": -13.97,
-   "j": -12.44,
+   "j": -11.16,
    "a": 14.91,
    "dt": "2026-12-15",
    "v": [
@@ -4936,7 +4936,7 @@
    "e": 252,
    "d": -3.06,
    "m": -7.54,
-   "j": 5.37,
+   "j": 6.11,
    "a": 13.06,
    "dt": "2026-12-15",
    "v": [
@@ -5008,7 +5008,7 @@
    "e": 123.74,
    "d": -0.87,
    "m": -4.06,
-   "j": 3.29,
+   "j": 3.63,
    "a": 34.05,
    "dt": "2026-12-15",
    "v": [
@@ -5080,7 +5080,7 @@
    "e": 834.3,
    "d": 4.11,
    "m": 8.39,
-   "j": -46.98,
+   "j": -44.45,
    "a": 56.55,
    "dt": "2026-12-15",
    "v": [
@@ -5224,7 +5224,7 @@
    "e": 572.2,
    "d": -0.1,
    "m": -3.28,
-   "j": 2.95,
+   "j": 2.58,
    "a": 3.77,
    "dt": "2026-12-15",
    "v": [
@@ -5296,7 +5296,7 @@
    "e": 288.2,
    "d": -0.55,
    "m": -4.25,
-   "j": 10.08,
+   "j": 10.34,
    "a": 5.94,
    "dt": "2026-12-15",
    "v": [
@@ -5368,7 +5368,7 @@
    "e": 27.18,
    "d": 0,
    "m": 0.67,
-   "j": 2.33,
+   "j": 1.65,
    "a": 20.27,
    "dt": "2026-12-15",
    "v": [
@@ -5440,7 +5440,7 @@
    "e": 28.49,
    "d": -3.46,
    "m": -13.44,
-   "j": -11.23,
+   "j": -10.44,
    "a": 20.31,
    "dt": "2026-12-15",
    "v": [
@@ -5512,7 +5512,7 @@
    "e": 44.655,
    "d": -0.53,
    "m": -9.31,
-   "j": 24.54,
+   "j": 24.04,
    "a": 49.26,
    "dt": "2026-12-15",
    "v": [
@@ -5584,7 +5584,7 @@
    "e": 49.62,
    "d": 0.26,
    "m": -7.67,
-   "j": 12.14,
+   "j": 11.46,
    "a": 11.54,
    "dt": "2026-12-15",
    "v": [
@@ -5656,7 +5656,7 @@
    "e": 56.48,
    "d": 0.97,
    "m": -0.91,
-   "j": 56.89,
+   "j": 61.12,
    "a": 1.05,
    "dt": "2026-12-15",
    "v": [
@@ -5728,7 +5728,7 @@
    "e": 158.3,
    "d": -3.12,
    "m": -10.56,
-   "j": -4.78,
+   "j": -6.08,
    "a": 15.75,
    "dt": "2026-12-15",
    "v": [
@@ -5800,7 +5800,7 @@
    "e": 60.08,
    "d": 1.93,
    "m": 5.44,
-   "j": -36.88,
+   "j": -36.26,
    "a": 37.62,
    "dt": "2026-12-15",
    "v": [
@@ -5872,7 +5872,7 @@
    "e": 37.265,
    "d": -0.32,
    "m": -7.82,
-   "j": -38.86,
+   "j": -38.44,
    "a": 39.83,
    "dt": "2026-12-15",
    "v": [
@@ -5944,7 +5944,7 @@
    "e": 66.64,
    "d": 0.3,
    "m": -0.6,
-   "j": -37.95,
+   "j": -37.54,
    "a": 37.4,
    "dt": "2026-12-15",
    "v": [
@@ -6016,7 +6016,7 @@
    "e": 46.29,
    "d": -1.2,
    "m": 4.97,
-   "j": -0.02,
+   "j": 0.41,
    "a": 7.07,
    "dt": "2026-12-15",
    "v": [
@@ -6088,7 +6088,7 @@
    "e": 18.8,
    "d": -0.5,
    "m": -2.36,
-   "j": 22.44,
+   "j": 22.16,
    "a": 7.39,
    "dt": "2026-12-15",
    "v": [
@@ -6160,7 +6160,7 @@
    "e": 58.32,
    "d": -0.82,
    "m": -1.59,
-   "j": 33.24,
+   "j": 32.91,
    "a": 5.91,
    "dt": "2026-12-15",
    "v": [
@@ -6232,7 +6232,7 @@
    "e": 169.05,
    "d": -7.12,
    "m": -4.57,
-   "j": -24.4,
+   "j": -24.46,
    "a": 29.27,
    "dt": "2026-12-15",
    "v": [
@@ -6304,7 +6304,7 @@
    "e": 18.145,
    "d": -2.89,
    "m": 7.91,
-   "j": -23.5,
+   "j": -24.05,
    "a": 36.75,
    "dt": "2026-12-15",
    "v": [
@@ -6376,7 +6376,7 @@
    "e": 26.5,
    "d": -3.95,
    "m": -5.46,
-   "j": 11.86,
+   "j": 7.33,
    "a": 12.37,
    "dt": "2026-12-15",
    "v": [
@@ -6448,7 +6448,7 @@
    "e": 1197.4,
    "d": -1.42,
    "m": -8.36,
-   "j": 28.61,
+   "j": 31.79,
    "a": 30.44,
    "dt": "2026-12-15",
    "v": [
@@ -6520,7 +6520,7 @@
    "e": 200.1,
    "d": -0.2,
    "m": -1.98,
-   "j": 2.03,
+   "j": 3.7,
    "a": 9.13,
    "dt": "2026-12-15",
    "v": [
@@ -6592,7 +6592,7 @@
    "e": 370.4,
    "d": -2.67,
    "m": -8.32,
-   "j": -40.84,
+   "j": -41.81,
    "a": 43.2,
    "dt": "2026-12-15",
    "v": [
@@ -6664,7 +6664,7 @@
    "e": 73.91,
    "d": -2.75,
    "m": -9.82,
-   "j": 33.17,
+   "j": 35.61,
    "a": 13.48,
    "dt": "2026-12-15",
    "v": [
@@ -6736,7 +6736,7 @@
    "e": 271.5,
    "d": 0.85,
    "m": 18.3,
-   "j": 17.38,
+   "j": 19.34,
    "a": 0.73,
    "dt": "2026-12-15",
    "v": [
@@ -6808,7 +6808,7 @@
    "e": 315,
    "d": -0.76,
    "m": 1.65,
-   "j": 7.51,
+   "j": 7.25,
    "a": 13.37,
    "dt": "2026-12-15",
    "v": [
@@ -6880,7 +6880,7 @@
    "e": 57.48,
    "d": 1.86,
    "m": 13.75,
-   "j": 19.38,
+   "j": 24.23,
    "a": 10.55,
    "dt": "2026-12-15",
    "v": [
@@ -6949,10 +6949,10 @@
   "BA.L": {
    "k": 21.36,
    "w": "GBP",
-   "e": 25.48257,
+   "e": 25.46495,
    "d": 0.42,
    "m": 11.89,
-   "j": 26.13,
+   "j": 28.33,
    "a": 8.37,
    "dt": "2026-12-15",
    "v": [
@@ -7021,10 +7021,10 @@
   "AZN.L": {
    "k": 139.28,
    "w": "GBP",
-   "e": 166.1616,
+   "e": 166.0467,
    "d": -1.74,
    "m": -0.76,
-   "j": 2.32,
+   "j": 3.12,
    "a": 10.38,
    "dt": "2026-12-15",
    "v": [
@@ -7093,10 +7093,10 @@
   "SHEL.L": {
    "k": 35.09,
    "w": "GBP",
-   "e": 41.86252,
+   "e": 41.83357,
    "d": -2.38,
    "m": -5.3,
-   "j": 30.04,
+   "j": 33.6,
    "a": 13.1,
    "dt": "2026-12-15",
    "v": [
@@ -7165,10 +7165,10 @@
   "NESN.SW": {
    "k": 87.69,
    "w": "CHF",
-   "e": 93.92673,
+   "e": 94.11525,
    "d": 0.37,
    "m": -0.49,
-   "j": 11.07,
+   "j": 11.79,
    "a": 0.74,
    "dt": "2026-12-15",
    "v": [
@@ -7237,10 +7237,10 @@
   "NOVN.SW": {
    "k": 130.3,
    "w": "CHF",
-   "e": 139.5673,
+   "e": 139.8474,
    "d": 0.62,
    "m": -4.02,
-   "j": 21.5,
+   "j": 21.23,
    "a": 4.02,
    "dt": "2026-12-15",
    "v": [
@@ -7309,10 +7309,10 @@
   "RO.SW": {
    "k": 402,
    "w": "CHF",
-   "e": 430.5913,
+   "e": 431.4555,
    "d": 0.8,
    "m": -2.95,
-   "j": 21.16,
+   "j": 22.34,
    "a": 4.6,
    "dt": "2026-12-15",
    "v": [
@@ -7381,10 +7381,10 @@
   "UBSG.SW": {
    "k": 36.22,
    "w": "CHF",
-   "e": 38.79606,
+   "e": 38.87393,
    "d": -2.03,
    "m": -10.37,
-   "j": 6.03,
+   "j": 2.11,
    "a": 19.51,
    "dt": "2026-12-15",
    "v": [
@@ -7453,10 +7453,10 @@
   "NOVO-B.CO": {
    "k": 274.35,
    "w": "DKK",
-   "e": 36.6994,
+   "e": 36.69891,
    "d": -1.63,
    "m": -3.82,
-   "j": -13.29,
+   "j": -11.31,
    "a": 31.64,
    "dt": "2026-12-15",
    "v": [
@@ -7528,7 +7528,7 @@
    "e": 10.138,
    "d": -1.29,
    "m": -8.02,
-   "j": 2.68,
+   "j": 3.27,
    "a": 21.73,
    "dt": "2026-12-15",
    "v": [
@@ -7600,7 +7600,7 @@
    "e": 77.14,
    "d": -1.64,
    "m": -7.43,
-   "j": 11.75,
+   "j": 10.99,
    "a": 10.46,
    "dt": "2026-12-15",
    "v": [
@@ -7716,7 +7716,7 @@
     "ziel": 15,
     "these": "Stoßdämpfer mit kurzer Laufzeit — reagiert kaum auf Zinsänderungen.",
     "stueck": 15.3865,
-    "kurs": 117.27,
+    "kurs": 117.26,
     "einstand": 1792.71,
     "wert": 1804.3,
     "tag": 0.01
@@ -7744,7 +7744,7 @@
     "ziel": 10,
     "these": "Versicherung gegen die Rückkehr des Energieschocks. Bewusst nur 10 %, weil Gold teuer ist.",
     "stueck": 19.1065,
-    "kurs": 66.66,
+    "kurs": 66.65,
     "einstand": 1292.71,
     "wert": 1273.55,
     "tag": 0.76
@@ -8034,8 +8034,8 @@
     "nr": 1,
     "bedingung": "Brent-Öl schließt über 95 $",
     "aktion": "20 % der Welt-Aktien verkaufen, Erlös je zur Hälfte in Gold und kurzlaufende Anleihen",
-    "ist": "Brent 81,88 $",
-    "naehe": 86,
+    "ist": "Brent 83,17 $",
+    "naehe": 88,
     "status": "nah dran"
    },
    {
