@@ -1,5 +1,5 @@
 {
- "lauf": 19,
+ "lauf": 20,
  "merker": {
   "dfr": 2.5,
   "estr": 2.443,
@@ -254,8 +254,8 @@
   "freibetrag_rest": 986.2519470454555,
   "verlusttopf": 16.961374646204067,
   "steuern_gezahlt": 0,
-  "ter_info": 6.74666168071279,
-  "ter_bis": "2026-12-15",
+  "ter_info": 6.795825080243122,
+  "ter_bis": "2026-12-16",
   "budget": {
    "pro_woche": 2,
    "pro_jahr": 24,
@@ -1000,6 +1000,11 @@
     "2026-12-15",
     9807.63,
     9661.01
+   ],
+   [
+    "2026-12-16",
+    9762.59,
+    9646.23
    ]
   ]
  },
@@ -1024,22 +1029,6 @@
     }
    },
    {
-    "id": "M-2026-11",
-    "gestellt": "2026-11-16",
-    "pruefen": "2026-12-16",
-    "wahrscheinlichkeit": 62,
-    "behauptung": "Der Welt-ETF schließt am 16.12.2026 höher als heute (163,36 €).",
-    "begruendung": "Reine Basisrate, keine Marktmeinung: Seit 1950 endeten rund 62 von 100 Monaten im S&P 500 im Plus. Diese Prognose wird jeden Monat gestellt — liegt die App langfristig deutlich öfter oder seltener richtig als in 62 % der Fälle, stimmt etwas mit der Annahme nicht.",
-    "widerlegt_wenn": "Schlusskurs am Prüftag bei oder unter 163,36 €.",
-    "was_dann": "Nichts. Ein schwacher Monat ist kein Signal. Die Prognose dient der Kalibrierung, nicht dem Handeln.",
-    "test": {
-     "typ": "ende_ueber",
-     "markt": "welt",
-     "schwelle": 163.36,
-     "einheit": "€"
-    }
-   },
-   {
     "id": "M-2026-12",
     "gestellt": "2026-12-08",
     "pruefen": "2027-01-07",
@@ -1057,6 +1046,25 @@
    }
   ],
   "abgeschlossen": [
+   {
+    "id": "M-2026-11",
+    "gestellt": "2026-11-16",
+    "pruefen": "2026-12-16",
+    "wahrscheinlichkeit": 62,
+    "behauptung": "Der Welt-ETF schließt am 16.12.2026 höher als heute (163,36 €).",
+    "begruendung": "Reine Basisrate, keine Marktmeinung: Seit 1950 endeten rund 62 von 100 Monaten im S&P 500 im Plus. Diese Prognose wird jeden Monat gestellt — liegt die App langfristig deutlich öfter oder seltener richtig als in 62 % der Fälle, stimmt etwas mit der Annahme nicht.",
+    "widerlegt_wenn": "Schlusskurs am Prüftag bei oder unter 163,36 €.",
+    "was_dann": "Nichts. Ein schwacher Monat ist kein Signal. Die Prognose dient der Kalibrierung, nicht dem Handeln.",
+    "test": {
+     "typ": "ende_ueber",
+     "markt": "welt",
+     "schwelle": 163.36,
+     "einheit": "€"
+    },
+    "ergebnis": "daneben",
+    "ausgang": "Schlussstand am 16.12.2026: 156,16 € (Schwelle 163,36 €).",
+    "geprueft": "2026-12-16"
+   },
    {
     "id": "P-2026-08-05-A",
     "gestellt": "2026-08-05",
