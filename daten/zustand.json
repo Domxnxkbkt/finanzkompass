@@ -1,5 +1,5 @@
 {
- "lauf": 21,
+ "lauf": 22,
  "merker": {
   "dfr": 2.5,
   "estr": 2.443,
@@ -71,7 +71,7 @@
   "name": "SOFUS",
   "start_kapital": 10000,
   "start_datum": "2026-08-04",
-  "cash": 316.5956535239865,
+  "cash": 324.94389823576125,
   "positionen": [
    {
     "id": "welt",
@@ -96,7 +96,7 @@
       "preis": 160.5
      }
     ],
-    "div_bis": "2026-09-17"
+    "div_bis": "2026-12-17"
    },
    {
     "id": "geld",
@@ -238,7 +238,7 @@
    "name": "Einfach nur Welt-ETF",
    "beschreibung": "Am Starttag alles in einen Welt-Aktien-ETF gesteckt und nie wieder angefasst — die Messlatte, die der Bot schlagen muss.",
    "sym": "VGWL.DE",
-   "cash": 29.1342836455509,
+   "cash": 63.45463298003451,
    "lose": [
     {
      "d": "2026-08-04",
@@ -246,16 +246,16 @@
      "stueck": 61.58491496179443
     }
    ],
-   "div_bis": "2026-09-17",
-   "freibetrag_rest": 979.6060014481144,
+   "div_bis": "2026-12-17",
+   "freibetrag_rest": 955.5817569139758,
    "verlusttopf": 0
   },
   "freibetrag_jahr": 2026,
   "freibetrag_rest": 986.2519470454555,
-  "verlusttopf": 16.961374646204067,
+  "verlusttopf": 11.117603347961769,
   "steuern_gezahlt": 0,
-  "ter_info": 6.845695395056426,
-  "ter_bis": "2026-12-17",
+  "ter_info": 6.896103586206384,
+  "ter_bis": "2026-12-18",
   "budget": {
    "pro_woche": 2,
    "pro_jahr": 24,
@@ -446,6 +446,16 @@
     "spread": 0,
     "steuer": 0,
     "grund": "0,1941 € je Anteil auf 18,301 Anteile. Durch den Sparerpauschbetrag steuerfrei."
+   },
+   {
+    "datum": "2026-12-17",
+    "aktion": "Ausschüttung",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 8.35,
+    "order": 0,
+    "spread": 0,
+    "steuer": 0,
+    "grund": "0,5573 € je Anteil auf 14,980 Anteile. Durch den Sparerpauschbetrag steuerfrei."
    }
   ],
   "journal": [
@@ -1010,6 +1020,11 @@
     "2026-12-17",
     9877.26,
     9897.5
+   ],
+   [
+    "2026-12-18",
+    9947.87,
+    10094.41
    ]
   ]
  },
