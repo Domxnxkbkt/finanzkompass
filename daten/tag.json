@@ -1,15 +1,15 @@
 {
  "version": 2,
- "stand": "2026-12-19T10:56:36.605Z",
- "lauf_datum": "2026-12-19",
- "lauf_uhr": "11:56",
- "lauf": 22,
+ "stand": "2026-12-20T11:01:55.199Z",
+ "lauf_datum": "2026-12-20",
+ "lauf_uhr": "12:01",
+ "lauf": 23,
  "kurs_datum": "2026-12-18",
  "platz": {
   "gold": "3.678",
-  "brent": "90,02",
-  "btc": "47.044",
-  "btc_unter_hoch": "46",
+  "brent": "87,80",
+  "btc": "46.329",
+  "btc_unter_hoch": "47",
   "estr_netto": "2,3",
   "inflation": "3,7",
   "kurz_rendite": "2,6",
@@ -558,11 +558,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 2,
-   "wert": 90.0199966430664,
-   "delta": 0.4,
+   "wert": 87.80000305175781,
+   "delta": -2.07,
    "pp": false,
-   "monat": -2.1,
-   "unterHoch": 23.94,
+   "monat": -4.51,
+   "unterHoch": 25.81,
    "datum": "2026-12-18",
    "verlauf": [
     104.32,
@@ -624,7 +624,7 @@
     83.17,
     86.18,
     89.66,
-    90.02
+    87.8
    ]
   },
   {
@@ -634,14 +634,13 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 47043.828125,
-   "delta": 2.93,
+   "wert": 46329.41015625,
+   "delta": -1.52,
    "pp": false,
-   "monat": -20.7,
-   "unterHoch": 45.68,
-   "datum": "2026-12-19",
+   "monat": -22.73,
+   "unterHoch": 46.5,
+   "datum": "2026-12-20",
    "verlauf": [
-    84012,
     81311.9,
     81074.2,
     80790.8,
@@ -700,7 +699,8 @@
     43988.5,
     44772.5,
     45702.8,
-    47043.8
+    47046.8,
+    46329.4
    ]
   },
   {
@@ -1015,7 +1015,7 @@
    "wert": 2.5,
    "delta": null,
    "pp": true,
-   "datum": "2026-12-19",
+   "datum": "2026-12-20",
    "hinweis": "zuletzt geändert am 16.09.2026",
    "verlauf": []
   },
@@ -1050,13 +1050,13 @@
  ],
  "lage": {
   "titel": "Welt-Aktien legen zu (+1,6 %) — Ampel gelb",
-  "text": "Der weltweite Aktienmarkt schloss am 18.12.2026 +1,65 % und liegt 2,9 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +2,3 %. DAX +1,1 %, S&P 500 +1,5 %. Brent-Öl kostet 90,02 $, Gold 3.678 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "text": "Der weltweite Aktienmarkt schloss am 18.12.2026 +1,65 % und liegt 2,9 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +2,3 %. DAX +1,1 %, S&P 500 +1,5 %. Brent-Öl kostet 87,80 $, Gold 3.678 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "auto_titel": "Welt-Aktien legen zu (+1,6 %) — Ampel gelb",
-  "auto_text": "Der weltweite Aktienmarkt schloss am 18.12.2026 +1,65 % und liegt 2,9 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +2,3 %. DAX +1,1 %, S&P 500 +1,5 %. Brent-Öl kostet 90,02 $, Gold 3.678 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "auto_text": "Der weltweite Aktienmarkt schloss am 18.12.2026 +1,65 % und liegt 2,9 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +2,3 %. DAX +1,1 %, S&P 500 +1,5 %. Brent-Öl kostet 87,80 $, Gold 3.678 $. Die EZB hält den Einlagesatz bei 2,50 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "vonKI": false
  },
  "barometer": {
-  "wert": 34,
+  "wert": 33,
   "text": "Normal. Die üblichen Sorgen, nichts Außergewöhnliches.",
   "teile": [
    {
@@ -1076,8 +1076,8 @@
    },
    {
     "name": "Ölpreis",
-    "wert": 50,
-    "ist": "Brent 90,02 $"
+    "wert": 45,
+    "ist": "Brent 87,80 $"
    },
    {
     "name": "Inflation",
@@ -1127,7 +1127,7 @@
     "name": "Energiepreis",
     "gewicht": 2,
     "regel": "Brent über 95 $ → rot · 80 bis 95 $ → gelb · darunter grün",
-    "ist": "Brent 90,02 $",
+    "ist": "Brent 87,80 $",
     "ampel": "gelb",
     "text": "Erhöht, aber kein Schock. Die Energiepreise bleiben der Punkt, an dem die Lage am schnellsten kippen kann."
    },
@@ -1244,13 +1244,29 @@
   },
   {
    "stufe": "info",
-   "titel": "Bitcoin 46 % unter seinem Jahreshoch",
+   "titel": "Bitcoin 47 % unter seinem Jahreshoch",
    "text": "Rückgänge dieser Größe sind bei Krypto der Normalfall, nicht die Ausnahme. Deshalb gilt die Grenze: höchstens ein kleiner einstelliger Prozentanteil, und nur Geld, dessen Verlust nichts an deinem Plan ändert.",
    "regel": "Bitcoin mehr als 30 % unter 52-Wochen-Hoch",
    "betrifft": "Krypto"
   }
  ],
  "news": [
+  {
+   "titel": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+   "zeit": "2026-12-20T10:42:44.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+   "zeit": "2026-12-19T19:27:47.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
   {
    "titel": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
    "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
@@ -1295,22 +1311,6 @@
    "titel": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
    "zeit": "2026-12-18T13:15:30.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "zeit": "2026-12-18T11:30:51.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-   "zeit": "2026-12-18T10:23:08.000Z",
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
@@ -3350,16 +3350,15 @@
    ]
   },
   "BTC-EUR": {
-   "k": 44131.92,
+   "k": 43458.26,
    "w": "EUR",
-   "e": 44131.92,
-   "d": 3.07,
-   "m": -18.57,
-   "j": -41.33,
-   "a": 42.56,
-   "dt": "2026-12-19",
+   "e": 43458.26,
+   "d": -1.45,
+   "m": -20.76,
+   "j": -42.39,
+   "a": 43.44,
+   "dt": "2026-12-20",
    "v": [
-    74784,
     72463,
     72376,
     72109,
@@ -3418,20 +3417,20 @@
     41221,
     41726,
     42819,
-    44132
+    44099,
+    43458
    ]
   },
   "ETH-EUR": {
-   "k": 1467.66,
+   "k": 1447.81,
    "w": "EUR",
-   "e": 1467.66,
-   "d": 3.41,
-   "m": -2.4,
-   "j": -42.28,
-   "a": 39.41,
-   "dt": "2026-12-19",
+   "e": 1447.81,
+   "d": -1.2,
+   "m": -4.34,
+   "j": -43.05,
+   "a": 40.23,
+   "dt": "2026-12-20",
    "v": [
-    2199.4,
     2126.5,
     2128.3,
     2102.8,
@@ -3490,7 +3489,8 @@
     1273.3,
     1337.6,
     1419.2,
-    1467.7
+    1465.4,
+    1447.8
    ]
   },
   "AAPL": {
@@ -8047,8 +8047,8 @@
     "nr": 1,
     "bedingung": "Brent-Öl schließt über 95 $",
     "aktion": "20 % der Welt-Aktien verkaufen, Erlös je zur Hälfte in Gold und kurzlaufende Anleihen",
-    "ist": "Brent 90,02 $",
-    "naehe": 95,
+    "ist": "Brent 87,80 $",
+    "naehe": 92,
     "status": "nah dran"
    },
    {
