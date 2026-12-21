@@ -1,8 +1,8 @@
 {
- "lauf": 23,
+ "lauf": 24,
  "merker": {
   "dfr": 2.5,
-  "estr": 2.443,
+  "estr": 2.447,
   "infl": [
    "2026-11",
    3.7
@@ -71,7 +71,7 @@
   "name": "SOFUS",
   "start_kapital": 10000,
   "start_datum": "2026-08-04",
-  "cash": 324.94389823576125,
+  "cash": 326.3806451257234,
   "positionen": [
    {
     "id": "welt",
@@ -94,6 +94,11 @@
       "d": "2026-12-08",
       "stueck": 3.722957303975574,
       "preis": 160.5
+     },
+     {
+      "d": "2026-12-17",
+      "stueck": 3.5025779505590817,
+      "preis": 160.24
      }
     ],
     "div_bis": "2026-12-17"
@@ -113,7 +118,7 @@
      {
       "d": "2026-08-04",
       "preis": 149.823,
-      "stueck": 8.031268497086911
+      "stueck": 4.291832824001437
      },
      {
       "d": "2026-12-14",
@@ -252,16 +257,16 @@
   },
   "freibetrag_jahr": 2026,
   "freibetrag_rest": 986.2519470454555,
-  "verlusttopf": 11.117603347961769,
+  "verlusttopf": 7.400590713842956,
   "steuern_gezahlt": 0,
   "ter_info": 6.896103586206384,
-  "ter_bis": "2026-12-18",
+  "ter_bis": "2026-12-17",
   "budget": {
    "pro_woche": 2,
    "pro_jahr": 24,
-   "woche": "2026-W51",
+   "woche": "2026-W52",
    "verbraucht_woche": 2,
-   "verbraucht_jahr": 14
+   "verbraucht_jahr": 16
   },
   "merker_regeln": {
    "r1_aktiv": false,
@@ -456,6 +461,28 @@
     "spread": 0,
     "steuer": 0,
     "grund": "0,5573 € je Anteil auf 14,980 Anteile. Durch den Sparerpauschbetrag steuerfrei."
+   },
+   {
+    "datum": "2026-12-17",
+    "aktion": "Verkauf",
+    "position": "Xtrackers II EUR Overnight Rate Swap",
+    "betrag": 565.25,
+    "order": 1,
+    "spread": 0.28,
+    "steuer": 0,
+    "grund": "Regel 4: Welt-Aktien liegt 5,7 Punkte unter Ziel.",
+    "regel": 4
+   },
+   {
+    "datum": "2026-12-17",
+    "aktion": "Kauf",
+    "position": "Vanguard FTSE All-World",
+    "betrag": 561.25,
+    "order": 1,
+    "spread": 0.28,
+    "steuer": 0,
+    "grund": "Regel 4: Gegenseite des Rebalancings.",
+    "regel": 4
    }
   ],
   "journal": [
@@ -528,6 +555,11 @@
     "datum": "2026-12-16",
     "titel": "Regel 4 hat ausgelöst — und ich handle trotzdem nicht",
     "text": "Bedingung erfüllt (größte Abweichung: Welt-Aktien −6,1 Punkte (Ziel 30 %, ist 23,9 %) — ausgelöst, aber das Handelsbudget ist erschöpft). Das Handelsbudget dieser Woche ist aber aufgebraucht, und es steht über jeder Regel außer dem Ölpreisschock. Ich prüfe am nächsten Handelstag erneut."
+   },
+   {
+    "datum": "2026-12-17",
+    "titel": "Regel 4 ausgeführt: Diese Position auf die Zielquote zurückführen (Gegenseite: Geldmarkt)",
+    "text": "Auslöser: Eine Position weicht mehr als 5 Prozentpunkte von ihrer Zielquote ab — Stand: größte Abweichung: Welt-Aktien −5,7 Punkte (Ziel 30 %, ist 24,3 %). Verkauf Xtrackers II EUR Overnight Rate Swap für 565,25 €, Kauf Vanguard FTSE All-World für 561,25 €. Kosten dieser Umschichtung: 2,56 € (Orders, Spread, Steuern). Depotwert davor 9.885,61 €, danach 9.883,04 €."
    }
   ],
   "verlauf": [
@@ -1023,7 +1055,7 @@
    ],
    [
     "2026-12-18",
-    9947.87,
+    9883.04,
     10094.41
    ]
   ]
