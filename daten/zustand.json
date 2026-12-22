@@ -1,8 +1,8 @@
 {
- "lauf": 24,
+ "lauf": 25,
  "merker": {
   "dfr": 2.5,
-  "estr": 2.447,
+  "estr": 2.445,
   "infl": [
    "2026-11",
    3.7
@@ -272,7 +272,7 @@
    "r1_aktiv": false,
    "r2_stufe": 0,
    "r3_erledigt": false,
-   "gesperrt_notiz": "2026-W51/4"
+   "gesperrt_notiz": "2026-W52/4"
   },
   "transaktionen": [
    {
@@ -560,6 +560,11 @@
     "datum": "2026-12-17",
     "titel": "Regel 4 ausgeführt: Diese Position auf die Zielquote zurückführen (Gegenseite: Geldmarkt)",
     "text": "Auslöser: Eine Position weicht mehr als 5 Prozentpunkte von ihrer Zielquote ab — Stand: größte Abweichung: Welt-Aktien −5,7 Punkte (Ziel 30 %, ist 24,3 %). Verkauf Xtrackers II EUR Overnight Rate Swap für 565,25 €, Kauf Vanguard FTSE All-World für 561,25 €. Kosten dieser Umschichtung: 2,56 € (Orders, Spread, Steuern). Depotwert davor 9.885,61 €, danach 9.883,04 €."
+   },
+   {
+    "datum": "2026-12-22",
+    "titel": "Regel 4 hat ausgelöst — und ich handle trotzdem nicht",
+    "text": "Bedingung erfüllt (größte Abweichung: Geldmarkt −5,8 Punkte (Ziel 18 %, ist 12,2 %) — ausgelöst, aber das Handelsbudget ist erschöpft). Das Handelsbudget dieser Woche ist aber aufgebraucht, und es steht über jeder Regel außer dem Ölpreisschock. Ich prüfe am nächsten Handelstag erneut."
    }
   ],
   "verlauf": [
