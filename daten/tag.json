@@ -1,15 +1,15 @@
 {
  "version": 2,
- "stand": "2026-12-26T11:52:37.587Z",
- "lauf_datum": "2026-12-26",
- "lauf_uhr": "12:52",
- "lauf": 29,
+ "stand": "2026-12-27T11:58:14.010Z",
+ "lauf_datum": "2026-12-27",
+ "lauf_uhr": "12:58",
+ "lauf": 30,
  "kurs_datum": "2026-12-23",
  "platz": {
-  "gold": "3.647",
-  "brent": "90,80",
-  "btc": "49.251",
-  "btc_unter_hoch": "43",
+  "gold": "3.652",
+  "brent": "87,94",
+  "btc": "50.047",
+  "btc_unter_hoch": "42",
   "estr_netto": "2,6",
   "inflation": "3,7",
   "kurz_rendite": "2,8",
@@ -482,11 +482,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 3646.699951171875,
-   "delta": 0.78,
+   "wert": 3651.5,
+   "delta": 0.91,
    "pp": false,
-   "monat": 2.38,
-   "unterHoch": 31.43,
+   "monat": 2.52,
+   "unterHoch": 31.34,
    "datum": "2026-12-24",
    "verlauf": [
     4202.3,
@@ -548,7 +548,7 @@
     3635.9,
     3607.3,
     3618.6,
-    3646.7
+    3651.5
    ]
   },
   {
@@ -558,11 +558,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 2,
-   "wert": 90.80000305175781,
-   "delta": 0.17,
+   "wert": 87.94000244140625,
+   "delta": -2.99,
    "pp": false,
-   "monat": -0.66,
-   "unterHoch": 23.28,
+   "monat": -3.79,
+   "unterHoch": 25.69,
    "datum": "2026-12-24",
    "verlauf": [
     102.31,
@@ -624,7 +624,7 @@
     90.61,
     93.9,
     90.65,
-    90.8
+    87.94
    ]
   },
   {
@@ -634,14 +634,13 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 49251.0703125,
-   "delta": -1.21,
+   "wert": 50046.71875,
+   "delta": 1.52,
    "pp": false,
-   "monat": 14.49,
-   "unterHoch": 43.13,
-   "datum": "2026-12-26",
+   "monat": 7.84,
+   "unterHoch": 42.21,
+   "datum": "2026-12-27",
    "verlauf": [
-    81267.6,
     77775.1,
     77198.2,
     77434.8,
@@ -700,7 +699,8 @@
     46998.8,
     49187.5,
     49856.1,
-    49251.1
+    49297.6,
+    50046.7
    ]
   },
   {
@@ -1015,7 +1015,7 @@
    "wert": 2.75,
    "delta": null,
    "pp": true,
-   "datum": "2026-12-26",
+   "datum": "2026-12-27",
    "hinweis": "zuletzt geändert am 23.12.2026",
    "verlauf": []
   },
@@ -1050,14 +1050,14 @@
  ],
  "lage": {
   "titel": "Welt-Aktien legen zu (+0,7 %) — Ampel gelb",
-  "text": "Der weltweite Aktienmarkt schloss am 23.12.2026 +0,65 % und liegt 2,2 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +6,5 %. DAX +1,4 %, S&P 500 +0,7 %. Brent-Öl kostet 90,80 $, Gold 3.647 $. Die EZB hält den Einlagesatz bei 2,75 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "text": "Der weltweite Aktienmarkt schloss am 23.12.2026 +0,65 % und liegt 2,2 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +6,5 %. DAX +1,4 %, S&P 500 +0,7 %. Brent-Öl kostet 87,94 $, Gold 3.652 $. Die EZB hält den Einlagesatz bei 2,75 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "auto_titel": "Welt-Aktien legen zu (+0,7 %) — Ampel gelb",
-  "auto_text": "Der weltweite Aktienmarkt schloss am 23.12.2026 +0,65 % und liegt 2,2 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +6,5 %. DAX +1,4 %, S&P 500 +0,7 %. Brent-Öl kostet 90,80 $, Gold 3.647 $. Die EZB hält den Einlagesatz bei 2,75 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
+  "auto_text": "Der weltweite Aktienmarkt schloss am 23.12.2026 +0,65 % und liegt 2,2 % unter seinem 52-Wochen-Hoch; auf Monatssicht sind es +6,5 %. DAX +1,4 %, S&P 500 +0,7 %. Brent-Öl kostet 87,94 $, Gold 3.652 $. Die EZB hält den Einlagesatz bei 2,75 %, die Inflation im Euroraum liegt bei 3,7 %. Investieren ja, aber gestaffelt und mit gedämpfter Erwartung: größere Beträge auf mehrere Monate verteilen, Sparpläne unverändert laufen lassen.",
   "vonKI": false
  },
  "barometer": {
-  "wert": 30,
-  "text": "Normal. Die üblichen Sorgen, nichts Außergewöhnliches.",
+  "wert": 29,
+  "text": "Ruhig. Geringe Schwankungen, keine akuten Belastungen.",
   "teile": [
    {
     "name": "Nervosität (VIX)",
@@ -1076,8 +1076,8 @@
    },
    {
     "name": "Ölpreis",
-    "wert": 52,
-    "ist": "Brent 90,80 $"
+    "wert": 45,
+    "ist": "Brent 87,94 $"
    },
    {
     "name": "Inflation",
@@ -1127,7 +1127,7 @@
     "name": "Energiepreis",
     "gewicht": 2,
     "regel": "Brent über 95 $ → rot · 80 bis 95 $ → gelb · darunter grün",
-    "ist": "Brent 90,80 $",
+    "ist": "Brent 87,94 $",
     "ampel": "gelb",
     "text": "Erhöht, aber kein Schock. Die Energiepreise bleiben der Punkt, an dem die Lage am schnellsten kippen kann."
    },
@@ -1251,7 +1251,7 @@
   },
   {
    "stufe": "info",
-   "titel": "Bitcoin 43 % unter seinem Jahreshoch",
+   "titel": "Bitcoin 42 % unter seinem Jahreshoch",
    "text": "Rückgänge dieser Größe sind bei Krypto der Normalfall, nicht die Ausnahme. Deshalb gilt die Grenze: höchstens ein kleiner einstelliger Prozentanteil, und nur Geld, dessen Verlust nichts an deinem Plan ändert.",
    "regel": "Bitcoin mehr als 30 % unter 52-Wochen-Hoch",
    "betrifft": "Krypto"
@@ -3357,16 +3357,15 @@
    ]
   },
   "BTC-EUR": {
-   "k": 46028.22,
+   "k": 46778.32,
    "w": "EUR",
-   "e": 46028.22,
-   "d": -0.93,
-   "m": 15.86,
-   "j": -37.93,
-   "a": 40.09,
-   "dt": "2026-12-26",
+   "e": 46778.32,
+   "d": 1.57,
+   "m": 9.08,
+   "j": -37.27,
+   "a": 39.12,
+   "dt": "2026-12-27",
    "v": [
-    72849,
     69551,
     68899,
     69141,
@@ -3425,20 +3424,20 @@
     44035,
     45926,
     46458,
-    46028
+    46055,
+    46778
    ]
   },
   "ETH-EUR": {
-   "k": 1469.73,
+   "k": 1494.65,
    "w": "EUR",
-   "e": 1469.73,
-   "d": -0.67,
-   "m": 19.85,
-   "j": -40.86,
-   "a": 39.33,
-   "dt": "2026-12-26",
+   "e": 1494.65,
+   "d": 1.38,
+   "m": 13.01,
+   "j": -40.3,
+   "a": 38.3,
+   "dt": "2026-12-27",
    "v": [
-    2113.4,
     2011.6,
     2000.1,
     2011.5,
@@ -3497,7 +3496,8 @@
     1428,
     1456.6,
     1479.6,
-    1469.7
+    1474.3,
+    1494.7
    ]
   },
   "AAPL": {
@@ -7175,7 +7175,7 @@
   "NESN.SW": {
    "k": 86.81,
    "w": "CHF",
-   "e": 94.12338,
+   "e": 94.00108,
    "d": 1.05,
    "m": 0.61,
    "j": 11.54,
@@ -7247,7 +7247,7 @@
   "NOVN.SW": {
    "k": 130.76,
    "w": "CHF",
-   "e": 141.776,
+   "e": 141.5918,
    "d": 0.9,
    "m": 1.68,
    "j": 18.76,
@@ -7319,7 +7319,7 @@
   "RO.SW": {
    "k": 418.6,
    "w": "CHF",
-   "e": 453.8653,
+   "e": 453.2756,
    "d": 0.82,
    "m": 1.55,
    "j": 24.14,
@@ -7391,7 +7391,7 @@
   "UBSG.SW": {
    "k": 37.8,
    "w": "CHF",
-   "e": 40.98449,
+   "e": 40.93124,
    "d": 0.75,
    "m": 1.29,
    "j": 2.33,
@@ -8086,8 +8086,8 @@
     "nr": 1,
     "bedingung": "Brent-Öl schließt über 95 $",
     "aktion": "20 % der Welt-Aktien verkaufen, Erlös je zur Hälfte in Gold und kurzlaufende Anleihen",
-    "ist": "Brent 90,80 $",
-    "naehe": 96,
+    "ist": "Brent 87,94 $",
+    "naehe": 93,
     "status": "nah dran"
    },
    {
