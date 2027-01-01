@@ -1,5 +1,5 @@
 {
- "lauf": 34,
+ "lauf": 35,
  "merker": {
   "dfr": 2.75,
   "estr": 2.699,
@@ -62,6 +62,17 @@
    "sym": "VGWL.DE",
    "name": "Vanguard FTSE All-World UCITS ETF (ausschüttend)",
    "kurs": 160.5,
+   "titel": "Monatsrate investieren",
+   "herkunft": "regel",
+   "bot": "Bot hält seine Aufteilung"
+  },
+  {
+   "id": "plan-2027-01",
+   "datum": "2026-12-30",
+   "typ": "kaufen",
+   "sym": "VGWL.DE",
+   "name": "Vanguard FTSE All-World UCITS ETF (ausschüttend)",
+   "kurs": 166.64,
    "titel": "Monatsrate investieren",
    "herkunft": "regel",
    "bot": "Bot hält seine Aufteilung"
@@ -131,7 +142,8 @@
       "preis": 151.251
      }
     ],
-    "div_bis": "2026-08-04"
+    "div_bis": "2026-08-04",
+    "vorab": 7.548529875822169
    },
    {
     "id": "kurz",
@@ -156,7 +168,8 @@
       "preis": 116.855
      }
     ],
-    "div_bis": "2026-08-04"
+    "div_bis": "2026-08-04",
+    "vorab": 16.731970458853393
    },
    {
     "id": "europa",
@@ -201,7 +214,8 @@
       "preis": 64.34
      }
     ],
-    "div_bis": "2026-08-04"
+    "div_bis": "2026-08-04",
+    "vorab": 0
    },
    {
     "id": "thema",
@@ -221,7 +235,8 @@
       "stueck": 12.571839080459771
      }
     ],
-    "div_bis": "2026-08-04"
+    "div_bis": "2026-08-04",
+    "vorab": 4.573333333333332
    },
    {
     "id": "em",
@@ -241,7 +256,8 @@
       "stueck": 10.691756655618518
      }
     ],
-    "div_bis": "2026-08-04"
+    "div_bis": "2026-08-04",
+    "vorab": 0
    }
   ],
   "benchmark": {
@@ -257,11 +273,11 @@
     }
    ],
    "div_bis": "2026-12-17",
-   "freibetrag_rest": 955.5817569139758,
+   "freibetrag_rest": 1000,
    "verlusttopf": 0
   },
-  "freibetrag_jahr": 2026,
-  "freibetrag_rest": 986.2519470454555,
+  "freibetrag_jahr": 2027,
+  "freibetrag_rest": 971.146166331991,
   "verlusttopf": 4.048639035564181,
   "steuern_gezahlt": 0,
   "ter_info": 12.705577624511424,
@@ -271,7 +287,7 @@
    "pro_jahr": 24,
    "woche": "2026-W53",
    "verbraucht_woche": 2,
-   "verbraucht_jahr": 18
+   "verbraucht_jahr": 0
   },
   "merker_regeln": {
    "r1_aktiv": false,
@@ -602,6 +618,11 @@
     "datum": "2026-12-29",
     "titel": "Regel 4 hat ausgelöst — und ich handle trotzdem nicht",
     "text": "Bedingung erfüllt (größte Abweichung: Kurzläufer-Anleihen +80,6 Punkte (Ziel 15 %, ist 95,6 %) — ausgelöst, aber das Handelsbudget ist erschöpft). Das Handelsbudget dieser Woche ist aber aufgebraucht, und es steht über jeder Regel außer dem Ölpreisschock. Ich prüfe am nächsten Handelstag erneut."
+   },
+   {
+    "datum": "2027-01-01",
+    "titel": "Vorabpauschale 2026 abgerechnet",
+    "text": "Auf die thesaurierenden Positionen wurde mit dem Basiszins 3,20 % die Vorabpauschale berechnet. Fällige Steuer: 0,00 € — der Rest war durch den neuen Sparerpauschbetrag gedeckt. Der Betrag wird bei einem späteren Verkauf angerechnet."
    }
   ],
   "verlauf": [
@@ -1128,7 +1149,7 @@
   ]
  },
  "prognosen": {
-  "monat": "2026-12",
+  "monat": "2027-01",
   "offen": [
    {
     "id": "P-2026-08-05-C",
@@ -1160,6 +1181,22 @@
      "typ": "ende_ueber",
      "markt": "welt",
      "schwelle": 160.5,
+     "einheit": "€"
+    }
+   },
+   {
+    "id": "M-2027-01",
+    "gestellt": "2026-12-30",
+    "pruefen": "2027-01-29",
+    "wahrscheinlichkeit": 62,
+    "behauptung": "Der Welt-ETF schließt am 29.01.2027 höher als heute (166,64 €).",
+    "begruendung": "Reine Basisrate, keine Marktmeinung: Seit 1950 endeten rund 62 von 100 Monaten im S&P 500 im Plus. Diese Prognose wird jeden Monat gestellt — liegt die App langfristig deutlich öfter oder seltener richtig als in 62 % der Fälle, stimmt etwas mit der Annahme nicht.",
+    "widerlegt_wenn": "Schlusskurs am Prüftag bei oder unter 166,64 €.",
+    "was_dann": "Nichts. Ein schwacher Monat ist kein Signal. Die Prognose dient der Kalibrierung, nicht dem Handeln.",
+    "test": {
+     "typ": "ende_ueber",
+     "markt": "welt",
+     "schwelle": 166.64,
      "einheit": "€"
     }
    }
