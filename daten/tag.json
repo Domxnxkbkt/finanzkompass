@@ -1,15 +1,15 @@
 {
  "version": 2,
- "stand": "2027-01-01T13:53:07.751Z",
- "lauf_datum": "2027-01-01",
- "lauf_uhr": "14:53",
- "lauf": 35,
+ "stand": "2027-01-02T12:33:31.321Z",
+ "lauf_datum": "2027-01-02",
+ "lauf_uhr": "13:33",
+ "lauf": 36,
  "kurs_datum": "2026-12-30",
  "platz": {
   "gold": "3.597",
   "brent": "90,33",
-  "btc": "49.483",
-  "btc_unter_hoch": "43",
+  "btc": "47.007",
+  "btc_unter_hoch": "46",
   "estr_netto": "2,6",
   "inflation": "3,7",
   "kurz_rendite": "2,8",
@@ -634,14 +634,13 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 0,
-   "wert": 49482.87109375,
-   "delta": 0.32,
+   "wert": 47007.12890625,
+   "delta": -0.72,
    "pp": false,
-   "monat": 5.44,
-   "unterHoch": 42.86,
-   "datum": "2027-01-01",
+   "monat": -1.25,
+   "unterHoch": 45.72,
+   "datum": "2027-01-02",
    "verlauf": [
-    77345,
     80405.3,
     75942.1,
     75746.9,
@@ -700,7 +699,8 @@
     48033.1,
     49938.2,
     49323.2,
-    49482.9
+    47345.8,
+    47007.1
    ]
   },
   {
@@ -710,11 +710,11 @@
    "gruppe": "weitere",
    "einheit": "$",
    "nk": 4,
-   "wert": 1.0551862716674805,
-   "delta": -0.43,
+   "wert": 1.0544,
+   "delta": -0.5,
    "pp": false,
-   "monat": -2.82,
-   "unterHoch": 12.2,
+   "monat": -2.9,
+   "unterHoch": 12.26,
    "datum": "2027-01-01",
    "verlauf": [
     1.1213,
@@ -776,7 +776,7 @@
     1.06758,
     1.06293,
     1.05971,
-    1.05519
+    1.0544
    ]
   },
   {
@@ -1015,7 +1015,7 @@
    "wert": 2.75,
    "delta": null,
    "pp": true,
-   "datum": "2027-01-01",
+   "datum": "2027-01-02",
    "hinweis": "zuletzt geändert am 23.12.2026",
    "verlauf": []
   },
@@ -1275,13 +1275,45 @@
   },
   {
    "stufe": "info",
-   "titel": "Bitcoin 43 % unter seinem Jahreshoch",
+   "titel": "Bitcoin 46 % unter seinem Jahreshoch",
    "text": "Rückgänge dieser Größe sind bei Krypto der Normalfall, nicht die Ausnahme. Deshalb gilt die Grenze: höchstens ein kleiner einstelliger Prozentanteil, und nur Geld, dessen Verlust nichts an deinem Plan ändert.",
    "regel": "Bitcoin mehr als 30 % unter 52-Wochen-Hoch",
    "betrifft": "Krypto"
   }
  ],
  "news": [
+  {
+   "titel": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+   "zeit": "2027-01-02T09:05:07.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "zeit": "2027-01-02T07:59:46.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+   "zeit": "2027-01-02T07:02:27.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
+  {
+   "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+   "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+   "zeit": "2027-01-01T14:54:06.000Z",
+   "quelle": "tagesschau.de",
+   "wirkung": "neutral",
+   "warum": ""
+  },
   {
    "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
@@ -1313,48 +1345,9 @@
    "quelle": "tagesschau.de",
    "wirkung": "neutral",
    "warum": ""
-  },
-  {
-   "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-   "zeit": "2026-12-31T15:47:30.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
-   "zeit": "2026-12-31T14:25:33.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
-   "zeit": "2026-12-31T11:55:13.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
-  },
-  {
-   "titel": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-   "zeit": "2026-12-30T18:37:32.000Z",
-   "quelle": "tagesschau.de",
-   "wirkung": "neutral",
-   "warum": ""
   }
  ],
  "termine": [
-  {
-   "iso": "2027-01-01",
-   "termin": "US-Arbeitsmarktbericht",
-   "warum": "Wichtigster Einzelwert für den Kurs der US-Notenbank. Starke Zahlen schieben Zinssenkungen weiter weg.",
-   "relevanz": 4,
-   "ca": true
-  },
   {
    "iso": "2027-01-02",
    "termin": "Euroraum-Inflation (Schnellschätzung)",
@@ -1394,6 +1387,13 @@
    "iso": "2027-03-02",
    "termin": "Euroraum-Inflation (Schnellschätzung)",
    "warum": "Die Zahl, an der die EZB ihre nächste Zinsentscheidung ausrichtet.",
+   "relevanz": 4,
+   "ca": true
+  },
+  {
+   "iso": "2027-03-05",
+   "termin": "US-Arbeitsmarktbericht",
+   "warum": "Wichtigster Einzelwert für den Kurs der US-Notenbank. Starke Zahlen schieben Zinssenkungen weiter weg.",
    "relevanz": 4,
    "ca": true
   }
@@ -3397,16 +3397,15 @@
    ]
   },
   "BTC-EUR": {
-   "k": 47054.82,
+   "k": 44630.42,
    "w": "EUR",
-   "e": 47054.82,
-   "d": 0.6,
-   "m": 8.16,
-   "j": -37.68,
-   "a": 38.76,
-   "dt": "2027-01-01",
+   "e": 44630.42,
+   "d": -0.51,
+   "m": 1.09,
+   "j": -41.82,
+   "a": 41.91,
+   "dt": "2027-01-02",
    "v": [
-    69016,
     71568,
     67637,
     67956,
@@ -3465,20 +3464,20 @@
     45197,
     47124,
     46774,
-    47055
+    44858,
+    44630
    ]
   },
   "ETH-EUR": {
-   "k": 1539.75,
+   "k": 1452.68,
    "w": "EUR",
-   "e": 1539.75,
-   "d": 1.63,
-   "m": 14.66,
-   "j": -39.7,
-   "a": 36.44,
-   "dt": "2027-01-01",
+   "e": 1452.68,
+   "d": -1,
+   "m": 7.45,
+   "j": -45.48,
+   "a": 40.03,
+   "dt": "2027-01-02",
    "v": [
-    2028,
     2156.1,
     1990.1,
     2005.2,
@@ -3537,13 +3536,14 @@
     1445.5,
     1504.7,
     1515,
-    1539.8
+    1467.4,
+    1452.7
    ]
   },
   "AAPL": {
    "k": 337.33,
    "w": "USD",
-   "e": 319.6876,
+   "e": 319.926,
    "d": -0.78,
    "m": -3.95,
    "j": 24.47,
@@ -3615,7 +3615,7 @@
   "MSFT": {
    "k": 457.31,
    "w": "USD",
-   "e": 433.3927,
+   "e": 433.7159,
    "d": -1.05,
    "m": -3.82,
    "j": -3.3,
@@ -3687,7 +3687,7 @@
   "NVDA": {
    "k": 134.85,
    "w": "USD",
-   "e": 127.7973,
+   "e": 127.8926,
    "d": -1.33,
    "m": -13.93,
    "j": -28.59,
@@ -3759,7 +3759,7 @@
   "AMZN": {
    "k": 270.02,
    "w": "USD",
-   "e": 255.8979,
+   "e": 256.0888,
    "d": -0.67,
    "m": 2.87,
    "j": 19.21,
@@ -3831,7 +3831,7 @@
   "GOOGL": {
    "k": 281.25,
    "w": "USD",
-   "e": 266.5406,
+   "e": 266.7394,
    "d": -0.28,
    "m": -6.24,
    "j": -10.76,
@@ -3903,7 +3903,7 @@
   "META": {
    "k": 703.13,
    "w": "USD",
-   "e": 666.3563,
+   "e": 666.8532,
    "d": -0.29,
    "m": 8.51,
    "j": 8.11,
@@ -3975,7 +3975,7 @@
   "TSLA": {
    "k": 389.99,
    "w": "USD",
-   "e": 369.5935,
+   "e": 369.8691,
    "d": 0.63,
    "m": -8.12,
    "j": -10.98,
@@ -4047,7 +4047,7 @@
   "AVGO": {
    "k": 386.85,
    "w": "USD",
-   "e": 366.6177,
+   "e": 366.8911,
    "d": -1.74,
    "m": 13.16,
    "j": 11.29,
@@ -4119,7 +4119,7 @@
   "AMD": {
    "k": 466.37,
    "w": "USD",
-   "e": 441.9788,
+   "e": 442.3084,
    "d": -1.41,
    "m": 0.58,
    "j": 108.69,
@@ -4191,7 +4191,7 @@
   "NFLX": {
    "k": 62.34,
    "w": "USD",
-   "e": 59.07962,
+   "e": 59.12367,
    "d": 0.1,
    "m": 2.16,
    "j": -31.49,
@@ -4263,7 +4263,7 @@
   "PLTR": {
    "k": 210.54,
    "w": "USD",
-   "e": 199.5287,
+   "e": 199.6775,
    "d": -1.12,
    "m": 16.61,
    "j": 25.43,
@@ -4335,7 +4335,7 @@
   "BRK-B": {
    "k": 587.01,
    "w": "USD",
-   "e": 556.3094,
+   "e": 556.7242,
    "d": -0.74,
    "m": 2.32,
    "j": 18.15,
@@ -4407,7 +4407,7 @@
   "LLY": {
    "k": 1326.73,
    "w": "USD",
-   "e": 1257.342,
+   "e": 1258.28,
    "d": -0.93,
    "m": -3.65,
    "j": 22.8,
@@ -4479,7 +4479,7 @@
   "JNJ": {
    "k": 257.09,
    "w": "USD",
-   "e": 243.6442,
+   "e": 243.8259,
    "d": -0.33,
    "m": -3.28,
    "j": 23.99,
@@ -4551,7 +4551,7 @@
   "JPM": {
    "k": 305.29,
    "w": "USD",
-   "e": 289.3233,
+   "e": 289.5391,
    "d": -0.95,
    "m": -5.81,
    "j": -6.2,
@@ -4623,7 +4623,7 @@
   "V": {
    "k": 434.24,
    "w": "USD",
-   "e": 411.5292,
+   "e": 411.8361,
    "d": -2,
    "m": 2.18,
    "j": 25.33,
@@ -4695,7 +4695,7 @@
   "KO": {
    "k": 93.24,
    "w": "USD",
-   "e": 88.36354,
+   "e": 88.42944,
    "d": -0.92,
    "m": -0.79,
    "j": 34.9,
@@ -4767,7 +4767,7 @@
   "COST": {
    "k": 1051.37,
    "w": "USD",
-   "e": 996.3833,
+   "e": 997.1263,
    "d": -0.23,
    "m": -2.39,
    "j": 23.04,
@@ -4839,7 +4839,7 @@
   "TSM": {
    "k": 339.09,
    "w": "USD",
-   "e": 321.3556,
+   "e": 321.5952,
    "d": -0.67,
    "m": -10.37,
    "j": 6.09,
@@ -6999,7 +6999,7 @@
   "BA.L": {
    "k": 21.75,
    "w": "GBP",
-   "e": 26.15692,
+   "e": 26.15755,
    "d": 0.46,
    "m": 12.99,
    "j": 26.9,
@@ -7071,7 +7071,7 @@
   "AZN.L": {
    "k": 138.74,
    "w": "GBP",
-   "e": 166.8511,
+   "e": 166.8551,
    "d": 0.14,
    "m": 0.14,
    "j": 0.61,
@@ -7143,7 +7143,7 @@
   "SHEL.L": {
    "k": 39.24,
    "w": "GBP",
-   "e": 47.19069,
+   "e": 47.19182,
    "d": 0.96,
    "m": 6.3,
    "j": 43.21,
@@ -7215,7 +7215,7 @@
   "NESN.SW": {
    "k": 86.96,
    "w": "CHF",
-   "e": 94.37607,
+   "e": 94.37812,
    "d": 0.37,
    "m": -0.44,
    "j": 10.44,
@@ -7287,7 +7287,7 @@
   "NOVN.SW": {
    "k": 130.92,
    "w": "CHF",
-   "e": 142.085,
+   "e": 142.0881,
    "d": 0.15,
    "m": 1.88,
    "j": 19.45,
@@ -7359,7 +7359,7 @@
   "RO.SW": {
    "k": 417,
    "w": "CHF",
-   "e": 452.5624,
+   "e": 452.5722,
    "d": 0,
    "m": 1.02,
    "j": 24.4,
@@ -7431,7 +7431,7 @@
   "UBSG.SW": {
    "k": 38.28,
    "w": "CHF",
-   "e": 41.54457,
+   "e": 41.54547,
    "d": -0.18,
    "m": 0.47,
    "j": 3.57,
